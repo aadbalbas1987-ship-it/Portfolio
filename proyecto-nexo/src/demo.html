@@ -1,0 +1,133 @@
+<!doctype html><html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>Nexo | Centro de control gerencial</title>
+<style>
+:root{color-scheme:dark;--bg:#0d1420;--panel:#151f2f;--panel2:#111a28;--line:#2a394e;--text:#edf3fc;--muted:#acbad0;--accent:#ffb16e;--mint:#70e0b8;--blue:#80b2ff;--bad:#ff9b91}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,'Segoe UI',system-ui,sans-serif;line-height:1.4}button,input,select{font:inherit;color:inherit}button{cursor:pointer}a{color:var(--blue)}.shell{min-height:100vh;display:grid;grid-template-columns:214px 1fr}.rail{background:#111a29;padding:27px 15px 22px;display:flex;flex-direction:column;gap:13px;border-right:1px solid var(--line)}.brand{display:flex;align-items:center;gap:12px;margin:0 7px 16px}.sig{display:grid;place-items:center;background:var(--accent);color:#151722;width:43px;height:43px;border-radius:12px;font-weight:900;font-size:23px}.brand strong{font-size:28px;letter-spacing:.08em;line-height:1}.brand small{color:var(--muted);font-size:10px;letter-spacing:.12em}.nav{text-align:left;border:1px solid transparent;background:transparent;color:var(--muted);padding:11px 10px;border-radius:8px;font-size:13px;display:flex;gap:10px;align-items:center;min-height:40px}.nav span,.tag,.eyebrow{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}.nav[aria-current=true]{background:#2e2a28;border-color:#654732;color:#ffd5af;font-weight:700}.nav:hover{border-color:var(--accent)}.disclaimer{margin:auto 3px 0;border:1px solid var(--line);border-radius:10px;padding:12px;color:var(--muted);font-size:12px}.disclaimer b{color:#f3c9a7;display:block;margin-bottom:5px}.screen{padding:26px max(18px,2vw) 22px;min-width:0;max-width:1660px}.top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:20px}.eyebrow{color:var(--accent);margin:0 0 8px}.top h1{font-size:clamp(25px,3vw,40px);line-height:1.05;letter-spacing:-.035em;margin:0 0 9px}.sub{color:var(--muted);font-size:13px;margin:0}.tools{display:flex;gap:8px;flex-wrap:wrap;justify-content:end}.chip,select{white-space:nowrap;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:9px 10px;font-size:12px}.chip{color:var(--muted)}.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px;margin:0 0 12px}.card,.panel,.alert{border:1px solid var(--line);border-radius:12px;background:var(--panel);min-width:0;overflow:hidden}.card{padding:15px 14px 12px;position:relative}.card::after{content:"";height:3px;position:absolute;left:13px;right:13px;bottom:0;background:linear-gradient(90deg,var(--glow,var(--blue)),transparent 83%);opacity:.9}.label{font-size:11px;color:var(--muted);font-weight:750;letter-spacing:.075em;text-transform:uppercase}.val{font-weight:800;font-size:clamp(20px,2.1vw,29px);margin:5px 0 3px;letter-spacing:-.035em;white-space:nowrap}.cap,.minor{font-size:12px;color:var(--muted)}.good{color:var(--mint)}.bad{color:var(--bad)}.split{display:grid;grid-template-columns:1.7fr 1fr;gap:12px;margin:0 0 12px}.panel{padding:15px}.panel h2{font-size:15px;margin:0 0 4px}.panel p{margin:0 0 8px}.chart{width:100%;height:230px;display:block}.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:11px;color:var(--muted)}.legend i{display:inline-block;width:10px;height:4px;vertical-align:middle;border-radius:3px;margin-right:5px}.alert{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:14px 15px;background:#2c2427;border-color:#634344;margin:0 0 12px}.alert h2{font-size:17px;margin:2px 0 4px}.alert p{margin:0;color:#e3c6c2;font-size:13px}.alert .tag{color:#ffb09d}.cta,.jump{padding:9px 13px;border-radius:8px;border:1px solid #935e38;background:#ffb16e;color:#231912;font-weight:800;font-size:12px;white-space:nowrap}.jump{color:var(--blue);border-color:var(--line);background:var(--panel2)}.scroll{overflow:auto;max-height:265px}table{border-collapse:collapse;width:100%;font-size:12px;white-space:nowrap;text-align:left}th{background:#172437;color:#dbe7f7;position:sticky;top:0;z-index:1}td,th{padding:8px 9px;border-bottom:1px solid var(--line)}td{color:#c9d7e9}.n{text-align:right;font-variant-numeric:tabular-nums}.matrix.scroll{max-height:315px}.matrix td{text-align:center}.matrix .risk{color:#ffab9c;background:#502e35}.matrix .ok{color:#8ae4c3;background:#1f403c}.matrix .zero{color:#ffb09d;background:#602c36;font-weight:900}.list{padding:0;margin:12px 0 0;list-style:none}.list li{display:grid;grid-template-columns:95px 1fr;gap:9px;border-top:1px solid var(--line);padding:10px 0;font-size:12px;color:var(--muted)}.list strong{color:var(--text)}.footer{color:var(--muted);font-size:11px;border-top:1px solid var(--line);margin:16px 0 0;padding-top:10px;display:flex;gap:10px;justify-content:space-between}.docrow{background:#18283d;border:1px solid var(--line);border-radius:5px;font-size:11px;color:#a9ccff;padding:3px 6px}.barline{margin:13px 0;display:grid;grid-template-columns:90px 1fr 64px;gap:7px;align-items:center;font-size:12px}.track{background:#192940;border-radius:5px;height:12px;overflow:hidden}.track div{height:100%;border-radius:5px}.matrix input,input[type=search]{background:#101928;border:1px solid var(--line);border-radius:7px;padding:8px;color:white;font-size:12px;margin-bottom:8px}dialog{max-width:min(650px,95vw);background:#152237;border:1px solid #425c7c;color:var(--text);border-radius:14px;padding:22px}dialog::backdrop{background:#09101dc9}dialog h2{margin-top:0}.actions{margin-top:12px;display:flex;gap:9px;flex-wrap:wrap}.sr{clip:rect(0,0,0,0);position:absolute;width:1px;height:1px;overflow:hidden}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #ffb16e;outline-offset:2px}
+@media(max-width:980px){.shell{grid-template-columns:165px 1fr}.screen{padding-inline:13px}.rail{padding-inline:9px}.top{display:block}.tools{justify-content:start;margin-top:12px}.split{grid-template-columns:1.3fr 1fr}.val{font-size:20px}}
+@media(max-width:680px){.shell{display:block}.rail{padding:10px;display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;gap:4px}.brand{margin:0 9px 0 0}.brand strong{font-size:20px}.sig{height:30px;width:30px;font-size:18px}.brand small,.disclaimer,.nav span{display:none}.nav{min-height:34px;padding:5px 6px}.kpis{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr}.alert{display:block}.alert button{margin-top:9px}.chart{height:190px}.tools{justify-content:start}}
+@media print{body,.shell,.rail,.card,.panel,.alert{print-color-adjust:exact;-webkit-print-color-adjust:exact}.shell{grid-template-columns:150px 1fr}.screen{padding:12px}.chart{height:175px}}
+</style></head><body><div class="shell"><aside class="rail" aria-label="Navegación"><div class="brand"><div class="sig" aria-hidden="true">N</div><div><strong>NEXO</strong><br><small>DATA OPERATIONS</small></div></div><div id="nav" style="display:contents"></div><div class="disclaimer"><b>ENTORNO DE DEMO</b>Empresa ficticia<br>Corte: 30 nov 2026<br>Moneda: ARS sin IVA</div></aside><main class="screen" id="screen"></main></div><dialog id="detail"></dialog><script id="snapshot" type="application/json">__DATA__</script><script>
+'use strict';
+const DATA=JSON.parse(document.querySelector('#snapshot').textContent), T=DATA.tables;
+const VIEW=['Gerencia','Rentabilidad','Abastecimiento','Tesorería','Trazabilidad'];
+const pageIds=['gerencia','rentabilidad','abastecimiento','tesoreria','trazabilidad'];
+const B=['#82b5ff','#71dfbd','#ffb16e','#c5abff'];
+const COLORS=['#ffb16e','#70e0b8','#f4c275','#82b5ff','#c5abff'];
+const state={page:0,branch:'Todas',scenario:'Base',search:''};
+const fmt=(v,d=0)=>new Intl.NumberFormat('es-AR',{maximumFractionDigits:d,minimumFractionDigits:d}).format(v);
+const ars=x=>'$ '+fmt(x);
+const mm=x=>'$ '+fmt(x/1e6,2)+' M';
+const pc=x=>fmt(x*100,1)+'%';
+const sgn=x=>(x>=0?'+':'')+mm(x).replace('$ -','−$ ');
+const sum=(a,k)=>a.reduce((z,r)=>z+(+r[k]||0),0);
+const fl=(rows)=>rows.filter(r=>state.branch==='Todas'||r.Sucursal===state.branch);
+const qt=(x)=>String(x??'').replace(/[&<>"']/g,k=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[k]);
+const wk=T.Semana.map(r=>r.Semana);const month=['2026-09','2026-10','2026-11'];
+const nameMap=Object.fromEntries(T.Producto.map(x=>[x.SKU,x.Producto]));
+const tick=x=>x.slice(8,10)+'/'+x.slice(5,7);
+const title=(head,cap)=>'<h2>'+head+'</h2><p class="minor">'+cap+'</p>';
+const stat=(k,v,c,cls='')=>'<div class="card"><div class="label">'+k+'</div><div class="val '+cls+'">'+v+'</div><div class="cap">'+c+'</div></div>';
+const grp=(a)=>'<section class="kpis" aria-label="Indicadores">'+a.join('')+'</section>';
+const panel=(head,cap,content)=>'<section class="panel">'+title(head,cap)+content+'</section>';
+function flow(s){
+  const rows=fl(T.Flujo).filter(x=>x.Escenario===s);
+  let value=sum(fl(T.CajaCorte),'CajaInicial');
+  const steps=wk.map(w=>{let n=sum(rows.filter(x=>x.Semana===w),'Importe');value+=n;return {w,n,v:value}});
+  return {rows,steps,min:Math.min(...steps.map(x=>x.v)),bad:steps.filter(x=>x.v<0).length};
+}
+function sales(){
+ const v=fl(T.Venta);
+ return month.map(d=>{const vv=v.filter(x=>x.Fecha.startsWith(d));return {gross:sum(vv,'Bruto'),n:sum(vv,'Neto'),c:sum(vv,'CostoVenta'),dis:sum(vv,'Descuento'),u:sum(vv,'Unidades'),target:sum(fl(T.Meta).filter(x=>x.Fecha.startsWith(d)),'MetaVenta')}});
+}
+function legend(d){return '<div class="legend">'+d.map(([l,c])=>'<span><i style="background:'+c+'"></i>'+l+'</span>').join('')+'</div>'}
+function plot(series,labels,{bars=false,desc='Gráfico de datos sintéticos'}={}){
+ const W=660,H=228,X=58,Y=15,R=20,Bot=30;
+ const a=series.flatMap(x=>x.d),lo=Math.min(0,...a),hi=Math.max(1,...a),span=hi-lo;
+ const px=(j)=>X+25+j*(W-X-R-47)/Math.max(labels.length-1,1),py=(n)=>Y+(hi-n)*(H-Y-Bot)/span;
+ let r='';
+ for(let z=0;z<=4;z++){let v=hi-span*z/4,y=py(v);r+=`<path d="M${X} ${y}H${W-R}" stroke="#2b3d57" stroke-dasharray="4 5"/><text x="${X-8}" y="${y+4}" text-anchor="end" fill="#b4c3d9" font-size="11">${fmt(v/1e6,1)} M</text>`;}
+ if(lo<0)r+=`<path d="M${X} ${py(0)}H${W-R}" stroke="#ff9b91" stroke-width="1.3" opacity=".8"/>`;
+ labels.forEach((l,j)=>{if(labels.length<8||j%2===0)r+=`<text x="${px(j)}" y="${H-8}" text-anchor="middle" fill="#aabbd1" font-size="11">${qt(l)}</text>`});
+ series.forEach(({d,c,l,kind,dash},idx)=>{
+   if(kind==='bar'||bars){
+     const bw=labels.length>7?21:33;
+     d.forEach((v,j)=>r+=`<rect x="${px(j)-bw/2}" y="${Math.min(py(v),py(0))}" width="${bw}" height="${Math.abs(py(v)-py(0))}" rx="3" fill="${v<0?'#ff9b91':c}" opacity=".87"><title>${qt(l)} · ${qt(labels[j])}: ${ars(v)}</title></rect>`);
+   }else{
+     r+=`<polyline points="${d.map((v,j)=>px(j)+','+py(v)).join(' ')}" stroke="${c}" stroke-width="3" ${dash?'stroke-dasharray="6 5"':''} fill="none"/>`;
+     d.forEach((v,j)=>r+=`<circle cx="${px(j)}" cy="${py(v)}" r="4" fill="${c}" stroke="#141f30" stroke-width="1"><title>${qt(l)} · ${qt(labels[j])}: ${ars(v)}</title></circle>`);
+   }
+ });
+ return `<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="${qt(desc)}">${r}</svg>`+legend(series.map(x=>[x.l,x.c]));
+}
+const aButton=(id,l,type='jump')=>'<button class="'+type+'" data-page="'+id+'">'+l+'</button>';
+function grid(rows,columns,opt={}){
+ if(!rows.length)return '<p class="minor">Sin registros para esta selección.</p>';
+ return '<div class="scroll"><table><thead><tr>'+columns.map(c=>'<th scope="col" class="'+(c[2]?'n':'')+'">'+c[0]+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+columns.map(([h,k,n,cl])=>{let v=typeof k==='function'?k(r):r[k];return '<td class="'+(n?'n ':'')+(cl||'')+'">'+(h==='Documento'||h==='Orden'||h==='Referencia'?'<button class="docrow" data-doc="'+qt(v)+'">'+qt(v)+'</button>':qt(n?ars(v):v))+'</td>'}).join('')+'</tr>').join('')+'</tbody></table></div>';
+}
+function general(){
+ const a=sales(),x=a[2],ant=a[1],fb=flow('Base'),n=fl(T.StockCorte).filter(r=>r.Stock<r.Minimo).length;
+ return grp([stat('Ventas noviembre',mm(x.n),pc(x.n/ant.n-1)+' vs octubre','good'),stat('Margen bruto',pc((x.n-x.c)/x.n),mm(x.n-x.c)+' en noviembre'),stat('Caja al corte',mm(sum(fl(T.CajaCorte),'CajaInicial')),'Saldo inicial del pronóstico'),stat('Stock en alerta',n,'Posiciones SKU × sucursal',n?'bad':'good')])+
+ `<article class="alert"><div><div class="tag">Prioridad 01 / Liquidez</div><h2>${fb.min<0?'El crecimiento no se convirtió en caja':'Revisá el calendario de cobros y pagos'}</h2><p>${fb.bad} semanas proyectadas bajo cero. Piso del escenario base: ${mm(fb.min)} al cierre semanal.</p></div>${aButton(3,'Comparar escenarios →','cta')}</article>`+
+ '<div class="split">'+panel('Ventas frente a objetivo','ARS por mes · cierre comercial',plot([{d:a.map(z=>z.n),c:B[0],l:'Ventas netas',kind:'bar'},{d:a.map(z=>z.target),c:B[2],l:'Meta'}],['Sep','Oct','Nov'],{desc:'Venta mensual y objetivo comercial'}))+
+ panel('Agenda de decisión','Revisión corporativa · no cambia con el filtro','<ul class="list"><li><strong>01 · Cobrar</strong>FV-0073 adelanta caja si el cliente confirma.</li><li><strong>02 · Diferir</strong>OC-0026 es planificada, no un pago vencido ni una compra crítica.</li><li><strong>03 · Proteger</strong>OC-0025 repone NX01 en Norte; no diferir.</li></ul><div class="actions">'+aButton(2,'Ver abastecimiento')+aButton(4,'Ver evidencias')+'</div>')+'</div>';
+}
+function salesPage(){
+ const a=sales(),o=a[1],n=a[2],volume=(n.u-o.u)*(o.u?o.gross/o.u:0),mix=n.gross-o.gross-volume,disc=o.dis-n.dis;
+ const max=Math.max(1,Math.abs(volume),Math.abs(mix),Math.abs(disc));
+ const br=[['Volumen',volume],['Mix / precio',mix],['Descuentos',disc]];
+ const bars=br.map(([l,x])=>'<div class="barline"><span>'+l+'</span><div class="track"><div style="width:'+(Math.abs(x)/max*100)+'%;background:'+(x<0?'#ff9b91':'#70e0b8')+'"></div></div><strong>'+sgn(x)+'</strong></div>').join('');
+ return grp([stat('Venta anterior',mm(o.n),'Octubre 2026'),stat('Venta actual',mm(n.n),'Noviembre 2026'),stat('Cambio neto',sgn(n.n-o.n),'Noviembre menos octubre','good'),stat('Margen bruto',pc((n.n-n.c)/n.n),mm(n.n-n.c)+' en noviembre')])+
+ '<div class="split">'+panel('Evolución de ventas y margen','Tres meses · ARS sin IVA',plot([{d:a.map(z=>z.n),c:B[1],l:'Ventas netas'},{d:a.map(z=>z.n-z.c),c:B[0],l:'Margen bruto'}],['Sep','Oct','Nov']))+
+ panel('Qué movió la venta neta','Puente octubre → noviembre',bars+'<p class="minor">Volumen usa el precio bruto promedio de octubre. Mix/precio es la variación bruta restante; descuentos ya tienen signo.</p>')+'</div>'+
+ panel('Detalle comercial','Últimas 12 facturas de la selección. Abrí el identificador para seguirlo al cobro.',grid([...fl(T.Venta)].sort((x,y)=>y.Fecha.localeCompare(x.Fecha)).slice(0,12),[['Documento','Factura'],['Fecha','Fecha'],['SKU','SKU'],['Cliente','Cliente'],['Sucursal','Sucursal'],['Neto','Neto',1],['Descuento','Descuento',1]]));
+}
+function stock(){
+ const rows=fl(T.StockCorte),p=fl(T.Compra).filter(r=>r.Estado==='Abierta'),branches=[...new Set(rows.map(r=>r.Sucursal))];
+ const matrix='<div class="scroll matrix"><table><thead><tr><th>Producto / SKU</th>'+branches.map(b=>'<th>'+b+'</th>').join('')+'</tr></thead><tbody>'+T.Producto.map(k=>'<tr><th scope="row">'+qt(k.Producto)+' · '+k.SKU+'</th>'+branches.map(b=>{let r=rows.find(x=>x.Sucursal===b&&x.SKU===k.SKU);return '<td class="'+(r.Stock===0?'zero':r.Stock<r.Minimo?'risk':'ok')+'" title="'+qt(r.Estado)+'">'+r.Stock+' / '+r.Minimo+(r.PorRecibir?' · +'+r.PorRecibir:'')+'</td>'}).join('')+'</tr>').join('')+'</tbody></table></div>';
+ return grp([stat('Inventario valorizado',mm(sum(rows,'Valor')),'Costo histórico unitario'),stat('Quiebres',rows.filter(r=>r.Stock===0).length,'Posiciones sin unidades','bad'),stat('Bajo mínimo',rows.filter(r=>r.Stock<r.Minimo).length,'Incluye quiebres','bad'),stat('Compromisos abiertos',mm(sum(p,'Importe')),'No incluidos en cuentas por pagar')])+
+ panel('Mapa de stock y reposición','Disponible / mínimo · + unidades por recibir. Rojo: bajo mínimo. Verde: alcanza el mínimo.',matrix)+
+ '<div style="height:12px"></div>'+panel('Órdenes abiertas','Un compromiso planificado entra en caja una vez. No se registra como deuda hasta la recepción.',grid(p,[['Orden','Orden'],['Sucursal','Sucursal'],['SKU','SKU'],['Unidades','Unidades'],['Vencimiento esperado','Vence'],['Diferible','Diferible'],['Importe','Importe',1]]));
+}
+function cash(){
+ const b=flow('Base'),x=flow(state.scenario);
+ const steps=x.steps.map(k=>tick(k.w));
+ const rows=x.rows.slice().sort((x,y)=>x.Fecha.localeCompare(y.Fecha));
+ return grp([stat('Escenario',qt(state.scenario),'Alternativas excluyentes'),stat('Piso de caja',mm(x.min),'Peor cierre semanal en 13 semanas',x.min<0?'bad':'good'),stat('Semanas bajo cero',x.bad,'Base: '+b.bad,x.bad?'bad':'good'),stat('Mejora del piso',sgn(x.min-b.min),'Escenario menos Base')])+
+ '<div class="split">'+panel('Trayectoria de caja','Saldo por semana. La línea al cero marca déficit.',plot([{d:b.steps.map(z=>z.v),c:'#ffb16e',l:'Base',dash:state.scenario!=='Base'},...(state.scenario==='Base'?[]:[{d:x.steps.map(z=>z.v),c:B[0],l:state.scenario}])],steps,{desc:'Caja acumulada proyectada para las 13 semanas'}))+
+ panel('Flujo neto semanal','Entradas menos salidas, sin saldo inicial.',plot([{d:x.steps.map(z=>z.n),c:B[0],l:'Flujo neto',kind:'bar'}],steps))+'</div>'+
+ `<article class="alert"><div><div class="tag">Lectura del escenario</div><h2>${x.min<0?'El escenario todavía deja un déficit':'El escenario no deja cierres negativos'}</h2><p>Los cambios corren fechas, no agregan dinero. Saldo al final del horizonte comparado: ${mm(x.steps.at(-1).v)}.</p></div>${aButton(4,'Revisar documentos →','cta')}</article>`+
+ panel('Detalle de la proyección','Hacé clic en una referencia para ver la orden o factura y su programación.',grid(rows,[['Referencia','Referencia'],['Fecha estimada','Fecha'],['Sucursal','Sucursal'],['Evento','Tipo'],['Efecto en caja','Importe',1]]));
+}
+function trace(){
+ const filter=state.search.toLowerCase().trim(); const all=fl(T.Cuenta);
+ const filtered=all.filter(r=>!filter||Object.values(r).some(v=>String(v).toLowerCase().includes(filter)));
+ const controls=DATA.metrics.checks;
+ return grp([stat('Controles ejecutados',controls.length,'Resultado de la validación SQL'),stat('Con diferencias',controls.filter(r=>r.diferencias).length,'Sobre el conjunto completo','good'),stat('Documentos al corte',all.length,'Facturas y órdenes recibidas'),stat('Movimientos',fl(T.Movimiento).length,'Aperturas, ventas y recepciones')])+
+ '<div class="split">'+panel('Buscar documento','Ejemplos: FV-0073, Norte, Vencido.',`<label class="sr" for="search">Buscar documentos</label><input type="search" id="search" value="${qt(state.search)}" placeholder="Documento, sucursal o estado"><div id="docresults">`+docs(filtered)+'</div>')+panel('Controles de reconciliación','Cero diferencias no significa que el escenario esté garantizado.',grid(controls,[['Control','control'],['Estado','estado'],['Diferencias','diferencias']]))+'</div>';
+}
+const docs=(x)=>grid(x,[['Documento','Documento'],['Tipo','Tipo'],['Vence','Vence'],['Estado','Estado'],['Saldo','Saldo',1]]);
+const heads=['Centro de control gerencial','Ventas y rentabilidad','Compras e inventario','Caja y escenarios','Trazabilidad y controles'];
+const captions=['Simulación de retail tecnológico · Sep–nov 2026 · Horizonte de caja a 13 semanas','Entendé el crecimiento antes de decidir qué impulsar.','Identificá el inventario crítico sin confundir compras planificadas con deuda.','Probá fechas alternativas sin cambiar los importes de cada documento.','Abrí la evidencia y revisá los controles que sostienen el indicador.'];
+function render(){
+ const i=state.page;document.documentElement.style.setProperty('--accent',COLORS[i]);
+ document.querySelector('#nav').innerHTML=VIEW.map((p,j)=>`<button class="nav" data-page="${j}" aria-current="${i===j}"><span>0${j+1}</span>${p}</button>`).join('');
+ const sel=(id,label,opts,val)=>'<label class="sr" for="'+id+'">'+label+'</label><select id="'+id+'" aria-label="'+label+'">'+opts.map(o=>'<option'+(o===val?' selected':'')+'>'+qt(o)+'</option>').join('')+'</select>';
+ document.querySelector('#screen').innerHTML=`<header class="top"><div><p class="eyebrow">Nexo Intelligence / 0${i+1}</p><h1 id="heading" tabindex="-1">${heads[i]}</h1><p class="sub">${captions[i]}</p></div><div class="tools"><span class="chip">Corte · 30 NOV 2026</span>${sel('branch','Sucursal',['Todas',...T.Sucursal.map(x=>x.Sucursal)],state.branch)}${i===3?sel('scenario','Escenario',T.Escenario.map(x=>x.Escenario),state.scenario):''}</div></header>`+
+ [general,salesPage,stock,cash,trace][i]()+`<footer class="footer"><span>ANDRÉS DÍAZ · PORTAFOLIO DE DATOS</span><span>Vista web interactiva del caso · Archivo Power BI separado</span></footer>`;
+ document.querySelector('#branch').onchange=e=>{state.branch=e.target.value;render();document.querySelector('#branch').focus()};
+ const ss=document.querySelector('#scenario');if(ss)ss.onchange=e=>{state.scenario=e.target.value;render();document.querySelector('#scenario').focus()};
+ const input=document.querySelector('#search');if(input)input.oninput=e=>{state.search=e.target.value;const q=state.search.toLowerCase().trim();document.querySelector('#docresults').innerHTML=docs(fl(T.Cuenta).filter(r=>Object.values(r).some(v=>String(v).toLowerCase().includes(q))))};
+}
+function documentDetail(id){
+ const vals=[...T.Venta.filter(r=>r.Factura===id),...T.Compra.filter(r=>r.Orden===id)];
+ const bank=[...T.Cobro.filter(r=>r.Factura===id),...T.Pago.filter(r=>r.Orden===id)];
+ const plan=T.Flujo.filter(r=>r.Referencia===id);
+ const show=(o)=>Object.entries(o).map(([k,v])=>'<tr><th scope="row">'+qt(k)+'</th><td>'+qt(typeof v==='number'&&k!=='Unidades'?ars(v):v??'—')+'</td></tr>').join('');
+ const d=document.querySelector('#detail');d.innerHTML='<h2>'+qt(id)+'</h2>'+(vals.length?'<div class="scroll"><table>'+show(vals[0])+'</table></div>':'<p>Egreso operativo del escenario sin documento de proveedor.</p>')+
+ (bank.length?'<p>Aplicado al corte: '+ars(sum(bank,'Importe'))+'</p>':'')+
+ (plan.length?'<p>Fechas por escenario</p>'+grid(plan,[['Escenario','Escenario'],['Fecha','Fecha'],['Flujo','Importe',1]]):'')+'<form method="dialog" class="actions"><button class="cta">Cerrar</button></form>';d.showModal();
+}
+function go(id){state.page=id;render();document.querySelector('#heading').focus();window.scrollTo(0,0)}
+document.addEventListener('click',e=>{const el=e.target.closest('[data-page],[data-doc]');if(!el)return;if(el.dataset.page!==undefined){go(+el.dataset.page);location.hash=pageIds[state.page]}else documentDetail(el.dataset.doc)});
+window.addEventListener('hashchange',()=>{const n=pageIds.indexOf(location.hash.slice(1));if(n!==-1&&n!==state.page)go(n)});
+state.page=Math.max(0,pageIds.indexOf(location.hash.slice(1)));render();
+</script></body></html>
