@@ -39,7 +39,7 @@ def allocate(cfg):
             m3=sum((d(cfg['products'][x['sku']]['m3'])*x['transfer_cd'] for x in ll),D(0)))
     return lines,cargo,left
 
-def model(cfg):
+def model(cfg, incident=None):
     lines,cargo,left=allocate(cfg)
     cfgprice=cfg['pricing']
     factor=1+d(cfgprice['ict_percent'])/100
@@ -51,15 +51,19 @@ def model(cfg):
     for ab,c in cfg['segments'].items():
         a,b=ab.split('|');segment[(a,b)]=segment[(b,a)]=tuple(map(d,c))
     @lru_cache(None)
-    def route(vid,stops,start=D(0)):
+    def route(vid,stops,start=D(0),lateral=0):
         v={k:d(x) for k,x in cfg['vehicles'][vid].items() if k!='name'}
         kg=sum(cargo[b]['kg'] for b in stops);vol=sum(cargo[b]['m3'] for b in stops)
+        if lateral:
+            route_src,route_end=stops
+            sk=cfg['products'][incident['lateral']['sku']]
+            kg=d(sk['kg'])*lateral;vol=d(sk['m3'])*lateral
         if kg>v['kg'] or vol>v['m3']:return None
         t0=start
         t=start+v['load_h']+v['unplanned_wait_h']
         a=DEPOT; loaded=km=toll=D(0); arrivals={}
         for b in stops:
-            k,p=segment[(a,b)];loaded+=k;km+=k;toll+=p;t+=k/v['speed']
+            k,p=segment[(a,b)];loaded+=k if not lateral or a!=DEPOT else 0;km+=k;toll+=p;t+=k/v['speed']
             if t>d(cfg['branches'][b]['window_h']):return None
             arrivals[b]=f(t)
             t+=d(cfg['branches'][b]['stop_h']);a=b
@@ -84,7 +88,7 @@ def model(cfg):
         cost=money(sum(base.values())*factor)
         cont=money(cost*contingency_pct)
         price=money((cost+cont)/(1-margin))
-        units=sum(cargo[b]['units'] for b in stops)
+        units=lateral or sum(cargo[b]['units'] for b in stops)
         return dict(vehicle=vid,stops=list(stops),start=f(t0),end=f(t),hours=f(h),arrival=arrivals,
             km=f(km),loaded_km=f(loaded),liters=f(liters),kg=f(kg),m3=f(vol),units=units,
             cost_base=f(cost_oct),cost_adjustment=f(cost-cost_oct),cost=f(cost),contingency=f(cont),price=f(price),
@@ -115,7 +119,11 @@ def model(cfg):
     direct=evaluate(best_d,'directo'); combo=evaluate(best_c,'consolidado')
     assert direct is not None and combo is not None,(list(branches),cargo)
     assert direct['total_units']==combo['total_units']==sum(cargo[b]['units'] for b in branches)
-    return dict(pricing=cfgprice,company='Brújula Hogar',as_of=cfg['as_of'],stock=lines,dc=cfg['dc'],
+    if incident:
+        from contingency import solve
+        out_incident=solve(incident,lines,route,vehicles)
+    else:out_incident=None
+    return dict(incident=out_incident,pricing=cfgprice,company='Brújula Hogar',as_of=cfg['as_of'],stock=lines,dc=cfg['dc'],
         remaining_available=left,products=cfg['products'],fleet=cfg['vehicles'],
         cargo={k:{i:f(j) for i,j in v.items()} for k,v in cargo.items()},windows={b:cfg['branches'][b]['window_h'] for b in branches},
         plans=[direct,combo],saving=f(money(d(direct['cost'])-d(combo['cost']))),sources={'input':'data/red.json'})

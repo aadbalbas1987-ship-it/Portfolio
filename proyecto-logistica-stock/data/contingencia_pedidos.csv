@@ -1,0 +1,7 @@
+plan,destination,sku,promised,covered,pending,margin_at_risk
+van,Sur,NX-A01,36,0,36,223200
+van,Sur,NX-C03,33,0,33,161700
+lateral,Norte,NX-D04,24,0,24,136800
+lateral,Centro,NX-B02,28,0,28,201600
+lateral,Sur,NX-A01,36,0,36,223200
+lateral,Sur,NX-C03,33,0,33,161700

@@ -61,4 +61,32 @@ class TestNetwork(unittest.TestCase):
     self.assertAlmostEqual(t['cost_base']*1.0251,t['cost'],delta=.011)
     self.assertAlmostEqual((t['price']-t['cost']-t['contingency'])/t['price'],.15,5)
   self.assertAlmostEqual(self.r['saving'],82314.30,2)
+class TestContingency(unittest.TestCase):
+ @classmethod
+ def setUpClass(cls):
+  cls.cfg=load('contingencia.json')
+  cls.v=model(load('red.json'),cls.cfg)['incident']
+  cls.rows={r['id']:r for r in cls.v['plans']}
+ def test_promises_not_total_dispatch(self):
+  self.assertEqual(self.v['promised_count'],256)
+  self.assertEqual(self.rows['van']['on_time'],187)
+  self.assertEqual(self.rows['externo']['on_time'],256)
+  self.assertEqual(self.rows['externo']['delivered'],365)
+ def test_lateral_never_crosses_protected_stock(self):
+  self.assertEqual((self.v['lateral_units'],self.v['donor_remaining']),(48,72))
+  self.assertEqual(sum(r['qty'] for r in self.rows['lateral']['dispatch'] if r['origin']=='Centro'),48)
+ def test_contractor_cost_in_threshold_only_once(self):
+  own=self.rows[self.v['best_without_external']]
+  ext=self.rows['externo']
+  roof=D(str(own['internal_plus_loss']))-D(str(ext['internal_plus_loss']))
+  self.assertEqual(roof,D('345185.55'))
+  self.assertEqual(float(roof),self.v['break_even'])
+  self.assertLess(D(str(ext['internal_plus_loss']))+D(self.cfg['external_quote']),D(str(own['internal_plus_loss'])))
+  self.assertGreater(D(str(ext['internal_plus_loss']))+roof+D('.01'),D(str(own['internal_plus_loss'])))
+ def test_plan_promise_and_dispatch_counters(self):
+  for id_,p in self.rows.items():
+   self.assertEqual(p['on_time']+sum(r['pending'] for r in p['unserved']),self.v['promised_count'])
+   self.assertEqual(p['delivered'],sum(r['qty'] for r in p['dispatch']))
+   self.assertTrue(all(r['arrival_hour']>=r['depart_hour'] for r in p['dispatch']))
+   self.assertTrue(all(r['vehicle']=='VAN-01' or (id_=='externo' and r['vehicle']=='EXT-01') for r in p['dispatch']))
 if __name__=='__main__':unittest.main(verbosity=2)

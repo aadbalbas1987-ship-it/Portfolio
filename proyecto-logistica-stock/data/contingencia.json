@@ -1,0 +1,15 @@
+{
+  "incident_hour": "1.50",
+  "contractor_ready_hour": "1.95",
+  "external_quote": 165000,
+  "loss_probability_pct": 65,
+  "margin_by_sku": {"NX-A01":6200,"NX-B02":7200,"NX-C03":4900,"NX-D04":5700},
+  "lateral": {"donor":"Centro","destination":"Norte","sku":"NX-A01","donor_stock":120,"donor_floor":72},
+  "promised": {
+    "Norte": {"NX-A01":46,"NX-D04":24},
+    "Centro": {"NX-B02":28},
+    "Sur": {"NX-A01":36,"NX-C03":33},
+    "Oeste": {"NX-B02":29},
+    "Este": {"NX-C03":45,"NX-D04":15}
+  }
+}

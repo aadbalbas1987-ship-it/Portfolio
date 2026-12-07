@@ -100,6 +100,318 @@
         "wage_helper_month": "0"
       }
     },
+    "incident": {
+      "best_without_external": "van",
+      "break_even": 345185.55,
+      "contractor_ready_hour": "1.95",
+      "donor_remaining": 72,
+      "external_quote": 165000,
+      "incident_hour": "1.50",
+      "lateral": {
+        "destination": "Norte",
+        "donor": "Centro",
+        "donor_floor": 72,
+        "donor_stock": 120,
+        "sku": "NX-A01"
+      },
+      "lateral_units": 48,
+      "loss_probability_pct": 65,
+      "margin_by_sku": {
+        "NX-A01": 6200,
+        "NX-B02": 7200,
+        "NX-C03": 4900,
+        "NX-D04": 5700
+      },
+      "plans": [
+        {
+          "delivered": 257,
+          "dispatch": [
+            {
+              "arrival_hour": 3.051904761904762,
+              "depart_hour": 1.5,
+              "destination": "Norte",
+              "origin": "CD Principal",
+              "qty": 54,
+              "sku": "NX-A01",
+              "trip": 1,
+              "vehicle": "VAN-01"
+            },
+            {
+              "arrival_hour": 3.051904761904762,
+              "depart_hour": 1.5,
+              "destination": "Norte",
+              "origin": "CD Principal",
+              "qty": 38,
+              "sku": "NX-D04",
+              "trip": 1,
+              "vehicle": "VAN-01"
+            },
+            {
+              "arrival_hour": 2.263333333333333,
+              "depart_hour": 1.5,
+              "destination": "Centro",
+              "origin": "CD Principal",
+              "qty": 36,
+              "sku": "NX-B02",
+              "trip": 1,
+              "vehicle": "VAN-01"
+            },
+            {
+              "arrival_hour": 6.380952380952381,
+              "depart_hour": 4.070952380952381,
+              "destination": "Oeste",
+              "origin": "CD Principal",
+              "qty": 46,
+              "sku": "NX-B02",
+              "trip": 2,
+              "vehicle": "VAN-01"
+            },
+            {
+              "arrival_hour": 5.191428571428571,
+              "depart_hour": 4.070952380952381,
+              "destination": "Este",
+              "origin": "CD Principal",
+              "qty": 60,
+              "sku": "NX-C03",
+              "trip": 2,
+              "vehicle": "VAN-01"
+            },
+            {
+              "arrival_hour": 5.191428571428571,
+              "depart_hour": 4.070952380952381,
+              "destination": "Este",
+              "origin": "CD Principal",
+              "qty": 23,
+              "sku": "NX-D04",
+              "trip": 2,
+              "vehicle": "VAN-01"
+            }
+          ],
+          "expected_loss": 250185.0,
+          "id": "van",
+          "internal_plus_loss": 415086.74,
+          "on_time": 187,
+          "own_cost": 164901.74,
+          "risk_margin": 384900.0,
+          "unserved": [
+            {
+              "covered": 0,
+              "destination": "Sur",
+              "margin_at_risk": 223200,
+              "pending": 36,
+              "promised": 36,
+              "sku": "NX-A01"
+            },
+            {
+              "covered": 0,
+              "destination": "Sur",
+              "margin_at_risk": 161700,
+              "pending": 33,
+              "promised": 33,
+              "sku": "NX-C03"
+            }
+          ]
+        },
+        {
+          "delivered": 177,
+          "dispatch": [
+            {
+              "arrival_hour": 3.051904761904762,
+              "depart_hour": 1.5,
+              "destination": "Norte",
+              "origin": "Centro",
+              "qty": 48,
+              "sku": "NX-A01",
+              "trip": 1,
+              "vehicle": "VAN-01"
+            },
+            {
+              "arrival_hour": 6.380952380952381,
+              "depart_hour": 4.070952380952381,
+              "destination": "Oeste",
+              "origin": "CD Principal",
+              "qty": 46,
+              "sku": "NX-B02",
+              "trip": 2,
+              "vehicle": "VAN-01"
+            },
+            {
+              "arrival_hour": 5.191428571428571,
+              "depart_hour": 4.070952380952381,
+              "destination": "Este",
+              "origin": "CD Principal",
+              "qty": 60,
+              "sku": "NX-C03",
+              "trip": 2,
+              "vehicle": "VAN-01"
+            },
+            {
+              "arrival_hour": 5.191428571428571,
+              "depart_hour": 4.070952380952381,
+              "destination": "Este",
+              "origin": "CD Principal",
+              "qty": 23,
+              "sku": "NX-D04",
+              "trip": 2,
+              "vehicle": "VAN-01"
+            }
+          ],
+          "expected_loss": 470145.0,
+          "id": "lateral",
+          "internal_plus_loss": 634369.5,
+          "on_time": 135,
+          "own_cost": 164224.5,
+          "risk_margin": 723300.0,
+          "unserved": [
+            {
+              "covered": 0,
+              "destination": "Norte",
+              "margin_at_risk": 136800,
+              "pending": 24,
+              "promised": 24,
+              "sku": "NX-D04"
+            },
+            {
+              "covered": 0,
+              "destination": "Centro",
+              "margin_at_risk": 201600,
+              "pending": 28,
+              "promised": 28,
+              "sku": "NX-B02"
+            },
+            {
+              "covered": 0,
+              "destination": "Sur",
+              "margin_at_risk": 223200,
+              "pending": 36,
+              "promised": 36,
+              "sku": "NX-A01"
+            },
+            {
+              "covered": 0,
+              "destination": "Sur",
+              "margin_at_risk": 161700,
+              "pending": 33,
+              "promised": 33,
+              "sku": "NX-C03"
+            }
+          ]
+        },
+        {
+          "delivered": 365,
+          "dispatch": [
+            {
+              "arrival_hour": 3.051904761904762,
+              "depart_hour": 1.5,
+              "destination": "Norte",
+              "origin": "CD Principal",
+              "qty": 54,
+              "sku": "NX-A01",
+              "trip": 1,
+              "vehicle": "VAN-01"
+            },
+            {
+              "arrival_hour": 3.051904761904762,
+              "depart_hour": 1.5,
+              "destination": "Norte",
+              "origin": "CD Principal",
+              "qty": 38,
+              "sku": "NX-D04",
+              "trip": 1,
+              "vehicle": "VAN-01"
+            },
+            {
+              "arrival_hour": 2.263333333333333,
+              "depart_hour": 1.5,
+              "destination": "Centro",
+              "origin": "CD Principal",
+              "qty": 36,
+              "sku": "NX-B02",
+              "trip": 1,
+              "vehicle": "VAN-01"
+            },
+            {
+              "arrival_hour": 3.531052631578947,
+              "depart_hour": 1.95,
+              "destination": "Sur",
+              "origin": "CD Principal",
+              "qty": 62,
+              "sku": "NX-A01",
+              "trip": 2,
+              "vehicle": "EXT-01"
+            },
+            {
+              "arrival_hour": 3.531052631578947,
+              "depart_hour": 1.95,
+              "destination": "Sur",
+              "origin": "CD Principal",
+              "qty": 46,
+              "sku": "NX-C03",
+              "trip": 2,
+              "vehicle": "EXT-01"
+            },
+            {
+              "arrival_hour": 5.857368421052632,
+              "depart_hour": 1.95,
+              "destination": "Oeste",
+              "origin": "CD Principal",
+              "qty": 46,
+              "sku": "NX-B02",
+              "trip": 2,
+              "vehicle": "EXT-01"
+            },
+            {
+              "arrival_hour": 4.582631578947368,
+              "depart_hour": 1.95,
+              "destination": "Este",
+              "origin": "CD Principal",
+              "qty": 60,
+              "sku": "NX-C03",
+              "trip": 2,
+              "vehicle": "EXT-01"
+            },
+            {
+              "arrival_hour": 4.582631578947368,
+              "depart_hour": 1.95,
+              "destination": "Este",
+              "origin": "CD Principal",
+              "qty": 23,
+              "sku": "NX-D04",
+              "trip": 2,
+              "vehicle": "EXT-01"
+            }
+          ],
+          "expected_loss": 0.0,
+          "id": "externo",
+          "internal_plus_loss": 69901.19,
+          "on_time": 256,
+          "own_cost": 69901.19,
+          "risk_margin": 0.0,
+          "unserved": []
+        }
+      ],
+      "promised": {
+        "Centro": {
+          "NX-B02": 28
+        },
+        "Este": {
+          "NX-C03": 45,
+          "NX-D04": 15
+        },
+        "Norte": {
+          "NX-A01": 46,
+          "NX-D04": 24
+        },
+        "Oeste": {
+          "NX-B02": 29
+        },
+        "Sur": {
+          "NX-A01": 36,
+          "NX-C03": 33
+        }
+      },
+      "promised_count": 256
+    },
     "plans": [
       {
         "contingency": 18087.23,

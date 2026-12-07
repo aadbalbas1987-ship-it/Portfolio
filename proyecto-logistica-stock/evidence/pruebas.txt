@@ -1,3 +1,7 @@
+test_contractor_cost_in_threshold_only_once (__main__.TestContingency.test_contractor_cost_in_threshold_only_once) ... ok
+test_lateral_never_crosses_protected_stock (__main__.TestContingency.test_lateral_never_crosses_protected_stock) ... ok
+test_plan_promise_and_dispatch_counters (__main__.TestContingency.test_plan_promise_and_dispatch_counters) ... ok
+test_promises_not_total_dispatch (__main__.TestContingency.test_promises_not_total_dispatch) ... ok
 test_dc_reserve_and_commercial_need (__main__.TestNetwork.test_dc_reserve_and_commercial_need) ... ok
 test_payroll_components_index_margin_no_double_count (__main__.TestNetwork.test_payroll_components_index_margin_no_double_count) ... ok
 test_same_units_stops_no_overlap_and_capacity (__main__.TestNetwork.test_same_units_stops_no_overlap_and_capacity) ... ok
@@ -8,6 +12,6 @@ test_replenishment_does_not_count_in_transit_as_physical_on_day_zero (__main__.T
 test_transfer_preserves_donor_floor_and_reduces_purchase (__main__.TestStock.test_transfer_preserves_donor_floor_and_reduces_purchase) ... ok
 
 ----------------------------------------------------------------------
-Ran 8 tests in 0.016s
+Ran 12 tests in 0.042s
 
 OK

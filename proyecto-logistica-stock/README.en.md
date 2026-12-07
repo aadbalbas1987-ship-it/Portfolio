@@ -15,3 +15,7 @@ The DC prioritizes stockouts and low coverage without sending below its own rese
 **Trip costing:** wage and crew burden, overtime premium, working hours including loading, unloading and waiting; kilometers including return, loaded/empty diesel, tolls, tires and maintenance; insurance, vehicle taxes, garage, depreciation and administration. The fictional October base is multiplied **once** by 1.0251, the November 2026 FADEEAC general adjustment. [Original FADEEAC table hosted by ATC Rosario](https://atc-rosario.com.ar/wp-content/uploads/2021/02/30-11-NOVIEMBRE-2026.pdf). It is an index, not a carrier tariff. Illustrative price before taxes separates a 5% contingency and 15% margin on revenue.
 
 Run `python src/run.py`, then `python src/test_model.py` (Python 3.10+, no additional dependencies). Inputs are under `data/` and checks under `evidence/`. Read the [full Spanish methodology](README.md) for definitions, daily projection and limitations.
+
+## Truck outage
+
+The contingency model compares an in-house van, inter-branch transfer and a hired truck against the **same 256 units promised today**. It computes an illustrative **ARS 345,185.55 external freight ceiling** from the best non-external plan, logistics cost and expected cancellation margin. See the [detailed assumptions and dispatch order](docs/contingencia.md).

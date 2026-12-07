@@ -36,3 +36,7 @@ python src/test_model.py
 ```
 
 Requiere Python 3.10+ sin paquetes adicionales. Las bases están en `data/escenarios.json` y `data/red.json`; `data/resultados.json` se regenera y alimenta la web. La evidencia de pruebas está en `evidence/pruebas.txt`. Los valores simulados no deben usarse para despachar, cotizar transporte real, liquidar sueldos ni comprar.
+
+## Contingencia: el camión no sale
+
+Compará utilitario solo, traslado lateral y contratación externa con las **mismas 256 unidades comprometidas**. La cotización externa se contrasta con el margen esperado de pedidos que se cancelarían y el costo logístico; el techo ficticio es **ARS 345.185,55**. [Método, decisión y orden de salida](docs/contingencia.md).
