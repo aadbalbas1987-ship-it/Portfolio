@@ -109,7 +109,7 @@ def render(folder):
     box((72,738,1368,824),panel,16)
     txt(97,753,'LECTURA',15,True,accent)
     txt(97,779,wrap(d,cfg['insight'],1225,font(19)),19)
-    txt(74,849,wrap(d,'FUENTE: '+cfg['source']+'  |  VISTA REPRODUCIBLE · NO ES CAPTURA DE POWER BI',1290,font(14)),14,False,mute)
+    txt(74,849,wrap(d,'FUENTE: '+cfg['source']+'  |  VISTA EJECUTIVA · PORTAFOLIO DE DATOS',1290,font(14)),14,False,mute)
     im.save(folder/'tablero.png',optimize=True)
 if __name__=='__main__':
     folders=[BASE/s for s in sys.argv[1:]] or sorted(p for p in BASE.iterdir() if (p/'dashboard.json').is_file())

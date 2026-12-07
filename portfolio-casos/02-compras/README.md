@@ -1,5 +1,15 @@
 # 02 · Entregas a tiempo
 
+[Descargar proyecto de Power BI](power-bi.zip) · [Vista ejecutiva](tablero.png) · [Presentación del caso](caso.pdf)
+
+**La decisión:** Decidir qué proveedor requiere seguimiento y qué compra vencida escalar.
+
+**En el reporte:** Contrastá el porcentaje sobre líneas recibidas con el indicador ampliado. En **Evidencia**, filtrá pendientes vencidas y revisá la fecha comprometida de cada línea.
+
+**Control sin filtros:** **70 %** sobre líneas recibidas, **63,64 %** incluyendo pendientes vencidas y **2** líneas abiertas vencidas.
+
+Para abrir el proyecto, extraé el ZIP completo, abrí el archivo `.pbip` y elegí **Actualizar**. Los datos del caso están incorporados y no requieren cuentas ni conexiones externas.
+
 **Pregunta.** ¿Qué proveedor necesita atención por sus demoras y a cuál hay que pedir una fecha nueva por un pendiente vencido? Son dos decisiones diferentes: la primera mira entregas anteriores; la segunda, pedidos abiertos.
 
 ## El dato y su regla
@@ -29,4 +39,4 @@ Puntualidad % = DIVIDE([Líneas puntuales], [Líneas recibidas])
 Pendientes vencidas = CALCULATE(COUNTROWS(Compras), Compras[situacion] = "abierta_vencida")
 ```
 
-Mostrá tarjetas de puntualidad, demora y pendientes; barras por proveedor con n recibido, barras de tardanzas por familia y una tabla filtrada de pendientes vencidas. Formateá la tasa como porcentaje. Si tu instalación lo requiere, reemplazá las comas de argumentos DAX por punto y coma. La vista del repositorio es una salida reproducible del modelo, no un archivo PBIX.
+Mostrá tarjetas de puntualidad, demora y pendientes; barras por proveedor con n recibido, barras de tardanzas por familia y una tabla filtrada de pendientes vencidas. Formateá la tasa como porcentaje. Si tu instalación lo requiere, reemplazá las comas de argumentos DAX por punto y coma.

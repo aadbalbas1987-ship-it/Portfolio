@@ -23,4 +23,4 @@ CALCULATE(DISTINCTCOUNT(Ventas[invoice_id]), Ventas[line_kind] = "sale")
 
 **Una página alcanza:** tarjetas de ventas netas, tasa por importe y facturas; gráfico mensual de ventas brutas y cancelaciones; barras por país y filtro de período. Mostrá GBP y marcá diciembre de 2011 como incompleto. Para la revisión, elegí un país y un mes y verificá que las medidas coincidan con SQLite usando las mismas reglas.
 
-Este repositorio entrega los datos de entrada al tablero y la receta de modelado; no incluye un archivo `.pbix` generado o probado en Windows.
+Para abrir el informe portable con sus dos páginas y datos incorporados, usá el [proyecto del caso de Ventas](../../portfolio-casos/01-retail/power-bi.zip). Este documento conserva la receta para reconstruir el análisis desde la base detallada.

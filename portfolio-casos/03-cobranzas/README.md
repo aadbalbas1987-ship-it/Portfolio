@@ -1,5 +1,15 @@
 # 03 · Prioridad de cobro
 
+[Descargar proyecto de Power BI](power-bi.zip) · [Vista ejecutiva](tablero.png) · [Presentación del caso](caso.pdf)
+
+**La decisión:** Priorizar cobranzas según antigüedad y saldo, no solo por cantidad de facturas.
+
+**En el reporte:** Filtrá una cartera y compará el monto vencido con el tramo 61+. En **Evidencia**, verificá la factura que concentra el saldo y los días de mora ponderados.
+
+**Control sin filtros:** **ARS 1.685.000** abiertos; **ARS 1.160.000** vencidos; **ARS 475.000** en 61+ días.
+
+Para abrir el proyecto, extraé el ZIP completo, abrí el archivo `.pbip` y elegí **Actualizar**. Los datos del caso están incorporados y no requieren cuentas ni conexiones externas.
+
 **Pregunta.** ¿Cuánto saldo está vencido y en qué cartera conviene empezar a gestionar la mora más antigua sin perder de vista el total abierto?
 
 ## El dato y su regla
@@ -29,4 +39,4 @@ Tasa de mora = DIVIDE([Saldo vencido], [Saldo])
 Mora 61+ = CALCULATE([Saldo], Cartera[dias_mora] > 60)
 ```
 
-Mostrá tarjetas de saldo, mora y tramo 61+; barras por edad y concentración por cartera. Ordená la edad por su índice, no por el texto. El drill-through puede listar solo facturas ficticias con saldo positivo; no lleva nombres reales. Si la instalación lo requiere, reemplazá las comas de argumentos DAX por punto y coma. La vista del repositorio no es un archivo PBIX.
+Mostrá tarjetas de saldo, mora y tramo 61+; barras por edad y concentración por cartera. Ordená la edad por su índice, no por el texto. El drill-through puede listar solo facturas ficticias con saldo positivo; no lleva nombres reales. Si la instalación lo requiere, reemplazá las comas de argumentos DAX por punto y coma.

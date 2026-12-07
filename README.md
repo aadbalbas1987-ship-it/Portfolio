@@ -17,7 +17,7 @@ Trabajo desde la pregunta de negocio hasta la validación del dato. Este reposit
 
 [Índice de tableros y PDFs](portfolio-casos/) · [Proyecto base de Retail Analytics](retail-analytics-portfolio/)
 
-Los tableros PNG se generan desde los resultados. No son capturas de Power BI ni se incluyen archivos PBIX. Cada caso documenta la fuente, las reglas de cálculo y los límites. No se incluyen credenciales, archivos de trabajo ni historial de otros repositorios.
+Cada caso incluye un **proyecto editable de Power BI**, una vista ejecutiva y una página de evidencia. El índice reúne los archivos descargables, las fuentes y los controles de cada indicador. El material no contiene credenciales, archivos de trabajo ni historial de otros repositorios.
 
 ## Verificación local
 

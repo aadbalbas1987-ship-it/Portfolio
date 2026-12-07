@@ -1,5 +1,15 @@
 # 04 · Stock inmovilizado y riesgo de quiebre
 
+[Descargar proyecto de Power BI](power-bi.zip) · [Vista ejecutiva](tablero.png) · [Presentación del caso](caso.pdf)
+
+**La decisión:** Separar lo urgente para reponer de lo que conviene dejar de comprar.
+
+**En el reporte:** Filtrá por categoría y por prioridad. En **Evidencia**, conciliá físico, reservado y disponible antes de interpretar la cobertura; separá los artículos sin ventas observadas.
+
+**Control sin filtros:** **5 SKU en riesgo**, incluidos **2 quiebres**; **ARS 221.000** disponibles sin ventas observadas en 28 días.
+
+Para abrir el proyecto, extraé el ZIP completo, abrí el archivo `.pbip` y elegí **Actualizar**. Los datos del caso están incorporados y no requieren cuentas ni conexiones externas.
+
 **Pregunta:** ¿qué productos requieren atención inmediata y en cuáles conviene frenar la reposición?
 
 Caso de inventario y planeamiento con **datos sintéticos**. Corte: 30/09/2026. No representa operaciones de una empresa real.

@@ -1,5 +1,15 @@
 # 05 · ¿Está el tablero listo a las 08:00?
 
+[Descargar proyecto de Power BI](power-bi.zip) · [Vista ejecutiva](tablero.png) · [Presentación del caso](caso.pdf)
+
+**La decisión:** Saber si el tablero llegó a tiempo, incluso cuando no hubo corrida.
+
+**En el reporte:** Leé el indicador sobre días esperados y filtrá por semana. En **Evidencia**, distinguí falta de archivo, publicación tardía y reenvío bloqueado.
+
+**Control sin filtros:** **16/20** entregas puntuales, **18/20** publicaciones y **4** duplicados bloqueados en la simulación.
+
+Para abrir el proyecto, extraé el ZIP completo, abrí el archivo `.pbip` y elegí **Actualizar**. Los datos del caso están incorporados y no requieren cuentas ni conexiones externas.
+
 **Pregunta:** ¿puede una persona abrir el tablero a las 08:00 y confiar en que ve la última entrega esperada?
 
 Caso de control operativo con **datos sintéticos**. Simula un flujo de entregas diarias entre el 07/09 y el 02/10/2026. No son registros de infraestructura real ni prueba de ahorros, alertas o despliegues.
