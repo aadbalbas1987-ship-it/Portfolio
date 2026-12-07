@@ -1,0 +1,66 @@
+{
+  "eyebrow": "01 / INTELIGENCIA COMERCIAL",
+  "title": "Ventas con contexto",
+  "subtitle": "Ventas netas y cancelaciones | comercio electrónico británico",
+  "source": "UCI Online Retail · datos históricos públicos · GBP",
+  "kpis": [
+    [
+      "Ventas netas",
+      "GBP 9.758.809,99",
+      "Todo el período observado"
+    ],
+    [
+      "Cancelaciones",
+      "8,42 %",
+      "Sobre ventas brutas, por importe"
+    ],
+    [
+      "Facturas con venta",
+      "19.959",
+      "Identificadores distintos"
+    ]
+  ],
+  "charts": [
+    {
+      "kind": "line",
+      "title": "Ventas netas, meses completos",
+      "labels": [
+        "Jun",
+        "Jul",
+        "Ago",
+        "Sep",
+        "Oct",
+        "Nov"
+      ],
+      "values": [
+        0.691,
+        0.681,
+        0.694,
+        1.02,
+        1.071,
+        1.462
+      ],
+      "unit": "millones de GBP · 2011"
+    },
+    {
+      "kind": "bar",
+      "title": "Fuera del Reino Unido · noviembre",
+      "labels": [
+        "Francia",
+        "Irlanda",
+        "Alemania",
+        "Países Bajos",
+        "España"
+      ],
+      "values": [
+        30.7,
+        30.41,
+        26.04,
+        25.86,
+        8.53
+      ],
+      "unit": "miles de GBP netas"
+    }
+  ],
+  "insight": "Francia lideró fuera del Reino Unido en noviembre: GBP 30.697,51 netas. Diciembre no se compara: solo tiene nueve días."
+}

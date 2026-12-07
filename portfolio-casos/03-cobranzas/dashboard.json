@@ -1,0 +1,60 @@
+{
+  "eyebrow": "03 / COBRANZAS",
+  "title": "Prioridad de cobro",
+  "subtitle": "Saldo pendiente y antigüedad de mora a una fecha fija",
+  "source": "Datos sintéticos · 18 facturas · corte 31/10/2026 · ARS corrientes",
+  "kpis": [
+    [
+      "Saldo abierto",
+      "ARS 1.685.000",
+      "16 facturas con saldo"
+    ],
+    [
+      "Saldo vencido",
+      "ARS 1.160.000",
+      "68,8 % del abierto"
+    ],
+    [
+      "Más de 60 días",
+      "ARS 475.000",
+      "3 facturas prioritarias"
+    ]
+  ],
+  "charts": [
+    {
+      "kind": "bar",
+      "title": "Saldo por tramo de mora",
+      "labels": [
+        "Al día",
+        "1–30",
+        "31–60",
+        "61+"
+      ],
+      "values": [
+        525.0,
+        410.0,
+        275.0,
+        475.0
+      ],
+      "unit": "mil ARS"
+    },
+    {
+      "kind": "bar",
+      "title": "Mora de 61+ días por cartera",
+      "labels": [
+        "Cartera A",
+        "Cartera B",
+        "Cartera C",
+        "Cartera D"
+      ],
+      "values": [
+        250.0,
+        150.0,
+        0.0,
+        75.0
+      ],
+      "unit": "mil ARS"
+    }
+  ],
+  "insight": "Cartera A concentra ARS 250.000 de los ARS 475.000 con más de 60 días: empezar por esa factura y revisar su situación."
+}

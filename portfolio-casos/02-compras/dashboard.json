@@ -1,0 +1,58 @@
+{
+  "eyebrow": "02 / COMPRAS",
+  "title": "Entregas a tiempo",
+  "subtitle": "Cumplimiento de proveedores y pendientes al cierre de octubre",
+  "source": "Datos sintéticos · 24 líneas de compra · corte 31/10/2026",
+  "kpis": [
+    [
+      "Puntualidad",
+      "70 %",
+      "14 de 20 líneas recibidas"
+    ],
+    [
+      "Atraso promedio",
+      "3,7 días",
+      "Solo 6 líneas tardías"
+    ],
+    [
+      "Pendientes vencidas",
+      "2",
+      "No incluidas en puntualidad"
+    ]
+  ],
+  "charts": [
+    {
+      "kind": "bar",
+      "title": "Puntualidad por proveedor",
+      "labels": [
+        "Proveedor A",
+        "Proveedor B",
+        "Proveedor C",
+        "Proveedor D"
+      ],
+      "values": [
+        80.0,
+        40.0,
+        60.0,
+        100.0
+      ],
+      "unit": "%"
+    },
+    {
+      "kind": "bar",
+      "title": "Entregas tardías por familia",
+      "labels": [
+        "Embalajes",
+        "Insumos",
+        "Repuestos"
+      ],
+      "values": [
+        4,
+        1,
+        1
+      ],
+      "unit": "líneas"
+    }
+  ],
+  "insight": "Proveedor B entregó a tiempo solo 2 de 5 líneas; sus 3 tardanzas fueron de embalajes. Revisar esa familia antes de generalizar."
+}

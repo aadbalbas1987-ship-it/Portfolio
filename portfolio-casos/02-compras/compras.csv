@@ -1,0 +1,25 @@
+linea,proveedor,familia,fecha_compromiso,fecha_recibida
+OC01-01,Proveedor A,Insumos,2026-10-06,2026-10-05
+OC01-02,Proveedor A,Insumos,2026-10-06,2026-10-06
+OC02-01,Proveedor A,Embalajes,2026-10-13,2026-10-13
+OC03-01,Proveedor A,Embalajes,2026-10-20,2026-10-22
+OC04-01,Proveedor A,Repuestos,2026-10-27,2026-10-26
+OC05-01,Proveedor A,Insumos,2026-11-03,
+OC06-01,Proveedor B,Embalajes,2026-10-06,2026-10-11
+OC07-01,Proveedor B,Embalajes,2026-10-13,2026-10-19
+OC08-01,Proveedor B,Embalajes,2026-10-20,2026-10-25
+OC09-01,Proveedor B,Repuestos,2026-10-22,2026-10-22
+OC10-01,Proveedor B,Insumos,2026-10-27,2026-10-26
+OC11-01,Proveedor B,Embalajes,2026-10-28,
+OC12-01,Proveedor C,Insumos,2026-10-06,2026-10-07
+OC13-01,Proveedor C,Repuestos,2026-10-13,2026-10-16
+OC14-01,Proveedor C,Embalajes,2026-10-15,2026-10-14
+OC15-01,Proveedor C,Insumos,2026-10-20,2026-10-20
+OC16-01,Proveedor C,Repuestos,2026-10-24,2026-10-23
+OC17-01,Proveedor C,Repuestos,2026-10-29,
+OC18-01,Proveedor D,Repuestos,2026-10-06,2026-10-04
+OC19-01,Proveedor D,Insumos,2026-10-13,2026-10-13
+OC20-01,Proveedor D,Repuestos,2026-10-16,2026-10-15
+OC21-01,Proveedor D,Embalajes,2026-10-22,2026-10-20
+OC22-01,Proveedor D,Embalajes,2026-10-27,2026-10-27
+OC23-01,Proveedor D,Insumos,2026-11-04,

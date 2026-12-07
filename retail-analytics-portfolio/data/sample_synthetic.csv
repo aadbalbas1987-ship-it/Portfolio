@@ -1,0 +1,9 @@
+InvoiceNo,StockCode,Description,Quantity,InvoiceDate,UnitPrice,CustomerID,Country
+000101,10001,Producto A,2,2011-01-05 10:15:00,2.50,01001,United Kingdom
+000101,10002,Producto B,1,2011-01-05 10:15:00,3.50,01001,United Kingdom
+C000102,10001,Producto A,-1,2011-01-07 12:00:00,2.50,01001,United Kingdom
+000103,10003,Producto C,3,2011-02-05 09:00:00,0.335,,France
+000104,10004,Muestra,1,2011-02-05 11:00:00,0,01002,France
+A000105,M,Ajuste de inventario,1,2011-02-06 10:00:00,-1.50,,France
+000106,10005,Fecha errónea,1,2011-02-30,2.00,01002,France
+000101,10002,Producto B,1,2011-01-05 10:15:00,3.50,01001,United Kingdom

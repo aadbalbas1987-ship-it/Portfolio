@@ -1,0 +1,58 @@
+{
+  "eyebrow": "05 / CALIDAD",
+  "title": "¿Está el tablero listo a las 08:00?",
+  "subtitle": "Puntualidad y excepciones | 07/09 a 02/10/2026",
+  "source": "Datos sintéticos · 20 entregas laborables esperadas · horario local",
+  "kpis": [
+    [
+      "Cumplimiento",
+      "80 %",
+      "16 de 20 entregas a tiempo"
+    ],
+    [
+      "No publicados",
+      "2",
+      "1 sin archivo y 1 no publicado"
+    ],
+    [
+      "Duplicados bloqueados",
+      "4",
+      "Reenvíos retenidos en la simulación"
+    ]
+  ],
+  "charts": [
+    {
+      "kind": "line",
+      "title": "Cumplimiento por semana",
+      "labels": [
+        "07/09",
+        "14/09",
+        "21/09",
+        "28/09"
+      ],
+      "values": [
+        80.0,
+        60.0,
+        80.0,
+        100.0
+      ],
+      "unit": "%"
+    },
+    {
+      "kind": "bar",
+      "title": "Días fuera del compromiso",
+      "labels": [
+        "Tarde",
+        "Sin archivo",
+        "No publicado"
+      ],
+      "values": [
+        2,
+        1,
+        1
+      ],
+      "unit": "días"
+    }
+  ],
+  "insight": "La semana del 14/09 tuvo 60 % de cumplimiento. Un día sin archivo no genera una corrida: necesita una alarma aparte."
+}

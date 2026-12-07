@@ -1,0 +1,60 @@
+{
+  "eyebrow": "04 / INVENTARIO",
+  "title": "Stock inmovilizado y riesgo de quiebre",
+  "subtitle": "Cobertura por SKU y decisiones de reposición | corte: 30/09/2026",
+  "source": "Datos sintéticos · 12 SKU · demanda observada en los últimos 28 días",
+  "kpis": [
+    [
+      "SKU en riesgo",
+      "5",
+      "Quiebre o cobertura inferior a 7 días"
+    ],
+    [
+      "SKU en quiebre",
+      "2",
+      "Con demanda y sin unidades libres"
+    ],
+    [
+      "Sin demanda",
+      "ARS 221.000",
+      "Capital disponible sin ventas en 28 días"
+    ]
+  ],
+  "charts": [
+    {
+      "kind": "bar",
+      "title": "SKU en riesgo por categoría",
+      "labels": [
+        "Almacén",
+        "Bebidas",
+        "Cuidado",
+        "Limpieza",
+        "Hogar"
+      ],
+      "values": [
+        2,
+        1,
+        1,
+        1,
+        0
+      ],
+      "unit": "SKU"
+    },
+    {
+      "kind": "bar",
+      "title": "Capital disponible sin demanda",
+      "labels": [
+        "Hogar",
+        "Cuidado",
+        "Bebidas"
+      ],
+      "values": [
+        108.0,
+        78.0,
+        35.0
+      ],
+      "unit": "miles de ARS"
+    }
+  ],
+  "insight": "Atender los dos quiebres primero; revisar Hogar antes de volver a comprar: ARS 108.000 sin demanda en 28 días."
+}

@@ -1,0 +1,13 @@
+sku,categoria,stock_fisico,reservado,unidades_28d,costo_ars
+A01,Almacén,12,12,40,1800
+A02,Almacén,40,4,55,900
+A03,Almacén,13,3,50,1200
+B01,Bebidas,8,3,35,2200
+B02,Bebidas,27,2,0,1400
+B03,Bebidas,24,0,48,1500
+C01,Cuidado,3,3,15,3900
+C02,Cuidado,38,8,0,2600
+D01,Limpieza,31,3,22,3200
+D02,Limpieza,4,2,20,2500
+E01,Hogar,25,1,0,4500
+E02,Hogar,19,1,16,3700
