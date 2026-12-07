@@ -34,3 +34,7 @@ Cada caso incluye un **proyecto editable de Power BI**, una vista ejecutiva y un
 ## Verificación local
 
 Instalá las dependencias del [proyecto base](retail-analytics-portfolio/README.md) y ejecutá `python verificar.py` desde la raíz para verificar enlaces, pruebas y resultados de los laboratorios. Con `--retail-db RUTA_A_RETAIL.SQLITE` también se recalcula el caso de ventas. Usá `--render` si tenés Pillow, ReportLab y las fuentes requeridas para regenerar los PDFs y tableros. Las pruebas son de laboratorio; no se conectan a Odoo, IMAP ni a cuentas externas.
+
+## Logística y reposición
+
+**[Brújula Hogar](proyecto-logistica-stock/README.md)**. Cinco sucursales y un CD ficticios: políticas de stock, compra por cajas y dos planes de distribución con desglose de sueldos, costos y tarifa.

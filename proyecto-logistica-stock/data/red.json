@@ -1,0 +1,28 @@
+{
+  "as_of": "2026-12-07",
+  "pricing": {"base_month":"2026-10","indexed_month":"2026-11","ict_percent":"2.51","contingency":"0.05","margin_on_price":"0.15","source":"https://atc-rosario.com.ar/wp-content/uploads/2021/02/30-11-NOVIEMBRE-2026.pdf","publication":"https://atc-rosario.com.ar/category/indices-costos/indice-mensual-fadeeac/"},
+  "products": {
+    "NX-A01":{"name":"Kit Tecla","kg":"6","m3":"0.020","lead":5,"safety":2,"review":5,"pack":12},
+    "NX-B02":{"name":"Caja Órbita","kg":"15","m3":"0.045","lead":4,"safety":2,"review":4,"pack":12},
+    "NX-C03":{"name":"Soporte Luma","kg":"4","m3":"0.018","lead":6,"safety":2,"review":4,"pack":12},
+    "NX-D04":{"name":"Módulo Prisma","kg":"10","m3":"0.035","lead":3,"safety":2,"review":4,"pack":6}
+  },
+  "dc": {"NX-A01":[160,44],"NX-B02":[118,36],"NX-C03":[146,40],"NX-D04":[95,30]},
+  "branches": {
+    "Norte":{"window_h":"3.40","stop_h":"0.40","items":{"NX-A01":[24,56,0],"NX-B02":[85,14,0],"NX-C03":[37,28,0],"NX-D04":[0,21,8]}},
+    "Centro":{"window_h":"5.20","stop_h":"0.36","items":{"NX-A01":[120,28,0],"NX-B02":[21,49,0],"NX-C03":[45,21,0],"NX-D04":[28,14,0]}},
+    "Sur":{"window_h":"4.30","stop_h":"0.42","items":{"NX-A01":[0,22,14],"NX-B02":[38,21,0],"NX-C03":[15,35,21],"NX-D04":[45,7,0]}},
+    "Oeste":{"window_h":"6.70","stop_h":"0.35","items":{"NX-A01":[98,14,0],"NX-B02":[0,21,11],"NX-C03":[10,21,0],"NX-D04":[62,7,0]}},
+    "Este":{"window_h":"5.50","stop_h":"0.38","items":{"NX-A01":[54,21,0],"NX-B02":[75,14,0],"NX-C03":[0,21,14],"NX-D04":[8,21,3]}}
+  },
+  "vehicles": {
+    "VAN-01":{"name":"Utilitario urbano","kg":"1250","m3":"7.6","speed":"42","wage_driver_month":"1120000","wage_helper_month":"0","employer_factor":"0.31","provisions":"0.14","productive_h":"150","monthly_insurance":"156000","monthly_tax":"53000","monthly_garage":"105000","month_dispatch":"225000","purchase":"38200000","residual":"16100000","months_life":"60","diesel_liter":"1430","liters_100_loaded":"12.8","liters_100_empty":"9.5","maintenance_km":"120","tires_km":"38","load_h":"0.27","unplanned_wait_h":"0.16"},
+    "CAM-02":{"name":"Camión liviano con ayudante","kg":"3900","m3":"18.8","speed":"38","wage_driver_month":"1490000","wage_helper_month":"865000","employer_factor":"0.31","provisions":"0.14","productive_h":"150","monthly_insurance":"275000","monthly_tax":"87000","monthly_garage":"145000","month_dispatch":"350000","purchase":"80500000","residual":"31200000","months_life":"72","diesel_liter":"1430","liters_100_loaded":"23","liters_100_empty":"17","maintenance_km":"180","tires_km":"70","load_h":"0.43","unplanned_wait_h":"0.23"}
+  },
+  "segments": {
+    "CD Principal|Norte":[26,3900],"CD Principal|Centro":[14,950],"CD Principal|Sur":[35,3800],"CD Principal|Oeste":[23,3100],"CD Principal|Este":[29,4400],
+    "Norte|Centro":[18,1400],"Norte|Sur":[41,4700],"Norte|Oeste":[29,3000],"Norte|Este":[19,2300],
+    "Centro|Sur":[29,2200],"Centro|Oeste":[16,1300],"Centro|Este":[19,1600],
+    "Sur|Oeste":[31,2000],"Sur|Este":[24,1900],"Oeste|Este":[34,2800]
+  }
+}

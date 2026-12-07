@@ -1,0 +1,12 @@
+{
+  "company": "Brújula Hogar (empresa ficticia)",
+  "network": ["CD Principal", "Norte", "Centro", "Sur", "Oeste", "Este"],
+  "scenarios": [
+    {"id":"traslado","sku":"NX-A01","target":"Norte","donor":"Centro","start_stock":24,"supplier_lead":5,"transfer_lead":1,"pack":12,"interval":5,"safety_days":2,
+     "donor_stock":120,"donor_daily":4,"donor_cover_days":18,"sales":[8,8,8,8,8,8,8],"unserved":[0,0,0,0,0,0,0],"end_stocks":[72,64,56,48,40,32,24]},
+    {"id":"compra","sku":"NX-B02","target":"Centro","donor":null,"start_stock":21,"supplier_lead":4,"transfer_lead":0,"pack":12,"interval":4,"safety_days":2,
+     "sales":[7,7,7,7,7,7,7],"unserved":[0,0,0,0,0,0,0],"end_stocks":[63,56,49,42,35,28,21]},
+    {"id":"demanda","sku":"NX-C03","target":"Sur","donor":null,"start_stock":15,"supplier_lead":6,"transfer_lead":0,"pack":12,"interval":4,"safety_days":2,
+     "sales":[8,9,9,9,0,0,0],"unserved":[0,0,0,0,7,7,7],"end_stocks":[27,18,9,0,0,0,0],"out_of_stock_days":3,"received_since_history":15}
+  ]
+}

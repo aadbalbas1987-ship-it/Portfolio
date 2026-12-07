@@ -1,0 +1,13 @@
+test_dc_reserve_and_commercial_need (__main__.TestNetwork.test_dc_reserve_and_commercial_need) ... ok
+test_payroll_components_index_margin_no_double_count (__main__.TestNetwork.test_payroll_components_index_margin_no_double_count) ... ok
+test_same_units_stops_no_overlap_and_capacity (__main__.TestNetwork.test_same_units_stops_no_overlap_and_capacity) ... ok
+test_twenty_sku_location_pairs_and_varied_states (__main__.TestNetwork.test_twenty_sku_location_pairs_and_varied_states) ... ok
+test_censored_demand (__main__.TestStock.test_censored_demand) ... ok
+test_purchase_rounding (__main__.TestStock.test_purchase_rounding) ... ok
+test_replenishment_does_not_count_in_transit_as_physical_on_day_zero (__main__.TestStock.test_replenishment_does_not_count_in_transit_as_physical_on_day_zero) ... ok
+test_transfer_preserves_donor_floor_and_reduces_purchase (__main__.TestStock.test_transfer_preserves_donor_floor_and_reduces_purchase) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.016s
+
+OK

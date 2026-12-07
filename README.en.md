@@ -34,3 +34,7 @@ Each of the five analytical cases includes an **editable Power BI project**, an 
 ## Local verification
 
 Install the [foundation project](retail-analytics-portfolio/README.en.md) dependencies and run `python verificar.py` from the repository root. This checks links, tests, and lab outputs. Pass `--retail-db PATH_TO_RETAIL.SQLITE` to recalculate the sales case. Use `--render` with Pillow, ReportLab, and the required fonts to regenerate the PDFs and dashboard graphics. The lab tests do not connect to Odoo, IMAP, or any external account.
+
+## Distribution and replenishment
+
+**[Brújula Hogar](proyecto-logistica-stock/README.en.md)**. Five fictional branches and a DC: inventory decisions, case-pack purchasing and two delivery plans with transparent labor, cost and rate breakdowns.
