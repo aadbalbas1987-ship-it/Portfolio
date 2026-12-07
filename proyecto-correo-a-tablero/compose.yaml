@@ -1,0 +1,52 @@
+name: nexo-lab
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: nexo
+      POSTGRES_USER: nexo_owner
+      POSTGRES_PASSWORD: nexo-lab-db-only
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+      - ./src/schema-postgres.sql:/docker-entrypoint-initdb.d/01-lab.sql:ro
+    ports: ["127.0.0.1:55432:5432"]
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -h 127.0.0.1 -U nexo_owner -d nexo"]
+      interval: 3s
+      timeout: 3s
+      retries: 25
+  validator:
+    build: .
+    environment:
+      NEXO_DB_URL: postgresql://nexo_owner:nexo-lab-db-only@postgres:5432/nexo
+    restart: on-failure:5
+    depends_on:
+      postgres:
+        condition: service_healthy
+    ports: ["127.0.0.1:8080:8080"]
+  greenmail:
+    image: greenmail/standalone:2.1.17
+    environment:
+      GREENMAIL_OPTS: >-
+        -Dgreenmail.setup.test.smtp -Dgreenmail.setup.test.imap
+        -Dgreenmail.hostname=0.0.0.0
+        -Dgreenmail.users=laboratorio:nexo-lab-mail-only@nexo.test
+        -Dgreenmail.users.login=email
+        -Dgreenmail.verbose
+    ports: ["127.0.0.1:3025:3025"]
+  n8n:
+    image: docker.n8n.io/n8nio/n8n
+    environment:
+      GENERIC_TIMEZONE: America/Argentina/Buenos_Aires
+      TZ: America/Argentina/Buenos_Aires
+      N8N_SECURE_COOKIE: "false"
+      N8N_DIAGNOSTICS_ENABLED: "false"
+      N8N_VERSION_NOTIFICATIONS_ENABLED: "false"
+      N8N_PERSONALIZATION_ENABLED: "false"
+    ports: ["127.0.0.1:5678:5678"]
+    volumes:
+      - n8n_data:/home/node/.n8n
+    depends_on: [greenmail,validator]
+volumes:
+  pg_data:
+  n8n_data:

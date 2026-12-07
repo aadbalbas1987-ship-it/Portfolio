@@ -6,6 +6,10 @@
 
 Trabajo desde la pregunta de negocio hasta la validación del dato. Este repositorio reúne cinco casos reproducibles y una presentación de mi forma de trabajar. El caso de ventas usa datos públicos; los demás son laboratorios con datos ficticios, no resultados de empresas reales.
 
+## Del correo al tablero
+
+**[Laboratorio de ingesta y calidad](proyecto-correo-a-tablero/README.md)**: 15 controles, publicación atómica y reenvío sin duplicados. Datos ficticios, evidencia reproducible y una demo navegable que muestra por qué un adjunto inválido no reemplaza el último lote válido.
+
 ## Proyecto insignia
 
 **[Nexo · Centro de control gerencial](proyecto-nexo/)** integra ventas, compras, inventario, cobranzas y pagos. El caso simula una empresa que vende más pero prevé un déficit de caja; muestra qué decisiones cambian el calendario y permite revisar los documentos que las explican.

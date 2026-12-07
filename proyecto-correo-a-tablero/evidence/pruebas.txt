@@ -1,0 +1,21 @@
+test_corrected_and_previous_resend (__main__.Checks.test_corrected_and_previous_resend) ... ok
+test_duplicate_header (__main__.Checks.test_duplicate_header) ... ok
+test_duplicate_invoice (__main__.Checks.test_duplicate_invoice) ... ok
+test_empty_attachment (__main__.Checks.test_empty_attachment) ... ok
+test_initial_publish (__main__.Checks.test_initial_publish) ... ok
+test_invalid_does_not_replace (__main__.Checks.test_invalid_does_not_replace) ... ok
+test_rollback_if_database_check_fails (__main__.Checks.test_rollback_if_database_check_fails) ... ok
+test_simultaneous_mail_dedup (__main__.Checks.test_simultaneous_mail_dedup) ... ok
+test_unknown_dimension (__main__.Checks.test_unknown_dimension) ... ok
+test_volume_threshold (__main__.Checks.test_volume_threshold) ... ok
+test_watch_without_message_and_no_duplicates (__main__.Checks.test_watch_without_message_and_no_duplicates) ... ok
+test_wrong_currency (__main__.Checks.test_wrong_currency) ... ok
+test_wrong_encoding (__main__.Checks.test_wrong_encoding) ... ok
+test_wrong_folder (__main__.Checks.test_wrong_folder) ... ok
+test_wrong_origin (__main__.Checks.test_wrong_origin) ... ok
+test_wrong_types (__main__.Checks.test_wrong_types) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.033s
+
+OK

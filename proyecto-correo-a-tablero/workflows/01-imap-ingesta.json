@@ -1,0 +1,98 @@
+{
+  "name": "Nexo Lab | 01 Email a validación",
+  "nodes": [
+    {
+      "parameters": {
+        "mailbox": "INBOX",
+        "format": "resolved",
+        "dataPropertyAttachmentsPrefixName": "attachment_",
+        "postProcessAction": "nothing",
+        "options": {
+          "customEmailConfig": "[\"UNSEEN\"]",
+          "trackLastMessageId": true
+        }
+      },
+      "type": "n8n-nodes-base.emailReadImap",
+      "typeVersion": 2.1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "7c3f5c5b-9452-5df7-9c6f-c52e8f827e4f",
+      "name": "Correo local (IMAP)"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "// Consultar la API binaria: .binary[clave].data puede ser solo una referencia.\nconst items = $input.all();\nconst maxBytes = 256 * 1024;\nconst out = [];\nfor (let index = 0; index < items.length; index++) {\n  const item = items[index];\n  const addressList = item.json.from?.value;\n  const sender = Array.isArray(addressList) && addressList.length === 1\n    ? String(addressList[0]?.address ?? '').trim().toLowerCase() : '';\n  if (!sender) throw new Error('El simulador requiere un encabezado From con una sola dirección.');\n  const entries = Object.entries(item.binary ?? {});\n  if (entries.length !== 1) throw new Error('Se espera exactamente un adjunto por correo de prueba.');\n  const [property, metadata] = entries[0];\n  const bytes = await this.helpers.getBinaryDataBuffer(index, property);\n  if (bytes.length > maxBytes) throw new Error('El adjunto supera el tope de 256 KiB de este laboratorio.');\n  out.push({json:{\n    filename: String(metadata.fileName ?? 'sin-nombre'),\n    content_b64: bytes.toString('base64'),\n    sender,\n    mailbox: 'laboratorio@nexo.test',\n    folder: 'INBOX'\n  }, pairedItem:{item:index}});\n}\nreturn out;"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        260,
+        0
+      ],
+      "id": "f88d58bb-6e5c-5657-9831-1bdb91c48d7e",
+      "name": "Preparar adjunto"
+    },
+    {
+      "parameters": {
+        "url": "http://validator:8080/ingest",
+        "options": {
+          "timeout": 10000
+        },
+        "method": "POST",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}"
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        520,
+        0
+      ],
+      "id": "2da2f4af-cefd-594e-b46e-89cdcdddb9a6",
+      "name": "Validar y publicar si pasa",
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 1000
+    }
+  ],
+  "connections": {
+    "Correo local (IMAP)": {
+      "main": [
+        [
+          {
+            "node": "Preparar adjunto",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Preparar adjunto": {
+      "main": [
+        [
+          {
+            "node": "Validar y publicar si pasa",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "America/Argentina/Buenos_Aires",
+    "saveDataSuccessExecution": "none",
+    "saveDataErrorExecution": "none",
+    "saveManualExecutions": false,
+    "saveExecutionProgress": false
+  },
+  "pinData": {},
+  "tags": []
+}

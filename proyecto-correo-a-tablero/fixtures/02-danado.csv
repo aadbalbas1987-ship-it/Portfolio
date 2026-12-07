@@ -1,0 +1,3 @@
+periodo,fecha,factura,sucursal,moneda,bruto,descuento,neto,total_lote
+2026-12-07,2026-12-07,FV-0001,Centro,ARS,60000,5000,99999,125000
+2026-12-07,2026-12-07,FV-0002,Norte,ARS,73000,3000,70000,125000

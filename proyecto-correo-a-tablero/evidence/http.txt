@@ -1,0 +1,1 @@
+HTTP local: las rutas /health, /ingest, /snapshot y /watch respondieron. Totales 100000.00 → 100000.00 → 125000.00 → 125000.00.

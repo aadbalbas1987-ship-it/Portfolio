@@ -6,6 +6,10 @@
 
 I start with a business question and finish by validating the data behind the answer. This repository brings together five reproducible cases and a presentation of how I work. The sales case uses public data; the others use fictional data and do not report real company results.
 
+## From email to dashboard
+
+**[Ingestion and data quality lab](proyecto-correo-a-tablero/README.en.md)**: 15 controls, atomic publication and duplicate-safe resends. Fictional data, reproducible evidence and a browser demo show why an invalid file cannot replace the last valid batch.
+
 ## Flagship project
 
 **[Nexo · Executive Control Center](proyecto-nexo/README.en.md)** brings together sales, procurement, inventory, collections, and payments. It simulates a business with rising sales but a projected cash shortfall, showing which decisions change the timing and which source documents explain the numbers.

@@ -1,0 +1,1110 @@
+[
+  {
+    "label": "1 · Lote válido",
+    "description": "Primera publicación: ARS 100.000.",
+    "result": "published",
+    "state": {
+      "vigente": {
+        "periodo": "2026-12-07",
+        "id": "16526d58d2b8426b",
+        "publicado": "2026-12-07T09:00:00-03:00",
+        "total": "100000.00",
+        "ventas": [
+          {
+            "factura": "FV-0001",
+            "sucursal": "Centro",
+            "neto": "55000.00"
+          },
+          {
+            "factura": "FV-0002",
+            "sucursal": "Norte",
+            "neto": "45000.00"
+          }
+        ]
+      },
+      "historial": [
+        {
+          "id": "16526d58d2b8426b",
+          "periodo": "2026-12-07",
+          "status": "published",
+          "filename": "01-valido.csv",
+          "received_at": "2026-12-07T09:00:00-03:00",
+          "message": "Lote validado; actualizado el tablero",
+          "checks": [
+            {
+              "id": "V01",
+              "control": "Llegada al corte",
+              "state": "OK",
+              "detail": "Entrega del período hasta las 18:00 ART; los atrasos quedan registrados"
+            },
+            {
+              "id": "V02",
+              "control": "Origen esperado",
+              "state": "OK",
+              "detail": "Casilla, carpeta y remitente del laboratorio"
+            },
+            {
+              "id": "V03",
+              "control": "Adjunto íntegro",
+              "state": "OK",
+              "detail": "Adjunto legible, no vacío y dentro del límite"
+            },
+            {
+              "id": "V04",
+              "control": "Esquema",
+              "state": "OK",
+              "detail": "Columnas obligatorias únicas: periodo, fecha, factura, sucursal, moneda, bruto, descuento, neto, total_lote"
+            },
+            {
+              "id": "V05",
+              "control": "Tipos y fechas",
+              "state": "OK",
+              "detail": "Tipos válidos y un solo período diario"
+            },
+            {
+              "id": "V06",
+              "control": "Moneda y unidad",
+              "state": "OK",
+              "detail": "Moneda ARS; importes en pesos con hasta dos decimales"
+            },
+            {
+              "id": "V07",
+              "control": "Reenvío exacto",
+              "state": "OK",
+              "detail": "Huella SHA-256 del adjunto"
+            },
+            {
+              "id": "V08",
+              "control": "Facturas repetidas",
+              "state": "OK",
+              "detail": "Una fila por factura dentro del lote"
+            },
+            {
+              "id": "V09",
+              "control": "Clave de sucursal",
+              "state": "OK",
+              "detail": "Sucursales del catálogo ficticio"
+            },
+            {
+              "id": "V10",
+              "control": "Conteo por lote",
+              "state": "OK",
+              "detail": "2 recibidas = 2 aceptadas + 0 rechazadas"
+            },
+            {
+              "id": "V11",
+              "control": "Cuadre monetario",
+              "state": "OK",
+              "detail": "Bruto − descuento = neto por factura y suma = total declarado del lote"
+            },
+            {
+              "id": "V12",
+              "control": "Volumen anómalo",
+              "state": "NO_APLICA",
+              "detail": "Sin día comparable anterior"
+            },
+            {
+              "id": "V13",
+              "control": "Aislamiento",
+              "state": "OK",
+              "detail": "Transacción y bloqueo de escritura; una publicación a la vez"
+            },
+            {
+              "id": "V14",
+              "control": "Paquete completo",
+              "state": "OK",
+              "detail": "Huella y paquete normalizado completos"
+            },
+            {
+              "id": "V15",
+              "control": "SQL contra lote",
+              "state": "OK",
+              "detail": "Conteo e importes coinciden entre lote y filas almacenadas"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "label": "2 · Archivo rechazado",
+    "description": "Falló el cuadre. Sigue visible ARS 100.000.",
+    "result": "rejected",
+    "state": {
+      "vigente": {
+        "periodo": "2026-12-07",
+        "id": "16526d58d2b8426b",
+        "publicado": "2026-12-07T09:00:00-03:00",
+        "total": "100000.00",
+        "ventas": [
+          {
+            "factura": "FV-0001",
+            "sucursal": "Centro",
+            "neto": "55000.00"
+          },
+          {
+            "factura": "FV-0002",
+            "sucursal": "Norte",
+            "neto": "45000.00"
+          }
+        ]
+      },
+      "historial": [
+        {
+          "id": "7da05bd0df894a90",
+          "periodo": "2026-12-07",
+          "status": "rejected",
+          "filename": "02-danado.csv",
+          "received_at": "2026-12-07T09:01:00-03:00",
+          "message": "Bruto − descuento = neto por factura y suma = total declarado del lote",
+          "checks": [
+            {
+              "id": "V01",
+              "control": "Llegada al corte",
+              "state": "OK",
+              "detail": "Entrega del período hasta las 18:00 ART; los atrasos quedan registrados"
+            },
+            {
+              "id": "V02",
+              "control": "Origen esperado",
+              "state": "OK",
+              "detail": "Casilla, carpeta y remitente del laboratorio"
+            },
+            {
+              "id": "V03",
+              "control": "Adjunto íntegro",
+              "state": "OK",
+              "detail": "Adjunto legible, no vacío y dentro del límite"
+            },
+            {
+              "id": "V04",
+              "control": "Esquema",
+              "state": "OK",
+              "detail": "Columnas obligatorias únicas: periodo, fecha, factura, sucursal, moneda, bruto, descuento, neto, total_lote"
+            },
+            {
+              "id": "V05",
+              "control": "Tipos y fechas",
+              "state": "OK",
+              "detail": "Tipos válidos y un solo período diario"
+            },
+            {
+              "id": "V06",
+              "control": "Moneda y unidad",
+              "state": "OK",
+              "detail": "Moneda ARS; importes en pesos con hasta dos decimales"
+            },
+            {
+              "id": "V07",
+              "control": "Reenvío exacto",
+              "state": "OK",
+              "detail": "Huella SHA-256 del adjunto"
+            },
+            {
+              "id": "V08",
+              "control": "Facturas repetidas",
+              "state": "OK",
+              "detail": "Una fila por factura dentro del lote"
+            },
+            {
+              "id": "V09",
+              "control": "Clave de sucursal",
+              "state": "OK",
+              "detail": "Sucursales del catálogo ficticio"
+            },
+            {
+              "id": "V10",
+              "control": "Conteo por lote",
+              "state": "OK",
+              "detail": "2 recibidas = 2 aceptadas + 0 rechazadas"
+            },
+            {
+              "id": "V11",
+              "control": "Cuadre monetario",
+              "state": "ERROR",
+              "detail": "Bruto − descuento = neto por factura y suma = total declarado del lote"
+            },
+            {
+              "id": "V12",
+              "control": "Volumen anómalo",
+              "state": "OMITIDO",
+              "detail": "No se alcanzó esta etapa"
+            },
+            {
+              "id": "V13",
+              "control": "Aislamiento",
+              "state": "OMITIDO",
+              "detail": "No se alcanzó esta etapa"
+            },
+            {
+              "id": "V14",
+              "control": "Paquete completo",
+              "state": "OMITIDO",
+              "detail": "No se alcanzó esta etapa"
+            },
+            {
+              "id": "V15",
+              "control": "SQL contra lote",
+              "state": "OMITIDO",
+              "detail": "No se alcanzó esta etapa"
+            }
+          ]
+        },
+        {
+          "id": "16526d58d2b8426b",
+          "periodo": "2026-12-07",
+          "status": "published",
+          "filename": "01-valido.csv",
+          "received_at": "2026-12-07T09:00:00-03:00",
+          "message": "Lote validado; actualizado el tablero",
+          "checks": [
+            {
+              "id": "V01",
+              "control": "Llegada al corte",
+              "state": "OK",
+              "detail": "Entrega del período hasta las 18:00 ART; los atrasos quedan registrados"
+            },
+            {
+              "id": "V02",
+              "control": "Origen esperado",
+              "state": "OK",
+              "detail": "Casilla, carpeta y remitente del laboratorio"
+            },
+            {
+              "id": "V03",
+              "control": "Adjunto íntegro",
+              "state": "OK",
+              "detail": "Adjunto legible, no vacío y dentro del límite"
+            },
+            {
+              "id": "V04",
+              "control": "Esquema",
+              "state": "OK",
+              "detail": "Columnas obligatorias únicas: periodo, fecha, factura, sucursal, moneda, bruto, descuento, neto, total_lote"
+            },
+            {
+              "id": "V05",
+              "control": "Tipos y fechas",
+              "state": "OK",
+              "detail": "Tipos válidos y un solo período diario"
+            },
+            {
+              "id": "V06",
+              "control": "Moneda y unidad",
+              "state": "OK",
+              "detail": "Moneda ARS; importes en pesos con hasta dos decimales"
+            },
+            {
+              "id": "V07",
+              "control": "Reenvío exacto",
+              "state": "OK",
+              "detail": "Huella SHA-256 del adjunto"
+            },
+            {
+              "id": "V08",
+              "control": "Facturas repetidas",
+              "state": "OK",
+              "detail": "Una fila por factura dentro del lote"
+            },
+            {
+              "id": "V09",
+              "control": "Clave de sucursal",
+              "state": "OK",
+              "detail": "Sucursales del catálogo ficticio"
+            },
+            {
+              "id": "V10",
+              "control": "Conteo por lote",
+              "state": "OK",
+              "detail": "2 recibidas = 2 aceptadas + 0 rechazadas"
+            },
+            {
+              "id": "V11",
+              "control": "Cuadre monetario",
+              "state": "OK",
+              "detail": "Bruto − descuento = neto por factura y suma = total declarado del lote"
+            },
+            {
+              "id": "V12",
+              "control": "Volumen anómalo",
+              "state": "NO_APLICA",
+              "detail": "Sin día comparable anterior"
+            },
+            {
+              "id": "V13",
+              "control": "Aislamiento",
+              "state": "OK",
+              "detail": "Transacción y bloqueo de escritura; una publicación a la vez"
+            },
+            {
+              "id": "V14",
+              "control": "Paquete completo",
+              "state": "OK",
+              "detail": "Huella y paquete normalizado completos"
+            },
+            {
+              "id": "V15",
+              "control": "SQL contra lote",
+              "state": "OK",
+              "detail": "Conteo e importes coinciden entre lote y filas almacenadas"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "label": "3 · Lote corregido",
+    "description": "Nueva publicación: ARS 125.000.",
+    "result": "published",
+    "state": {
+      "vigente": {
+        "periodo": "2026-12-07",
+        "id": "cfec64de392c4511",
+        "publicado": "2026-12-07T09:02:00-03:00",
+        "total": "125000.00",
+        "ventas": [
+          {
+            "factura": "FV-0001",
+            "sucursal": "Centro",
+            "neto": "55000.00"
+          },
+          {
+            "factura": "FV-0002",
+            "sucursal": "Norte",
+            "neto": "70000.00"
+          }
+        ]
+      },
+      "historial": [
+        {
+          "id": "cfec64de392c4511",
+          "periodo": "2026-12-07",
+          "status": "published",
+          "filename": "03-corregido.csv",
+          "received_at": "2026-12-07T09:02:00-03:00",
+          "message": "Lote validado; actualizado el tablero",
+          "checks": [
+            {
+              "id": "V01",
+              "control": "Llegada al corte",
+              "state": "OK",
+              "detail": "Entrega del período hasta las 18:00 ART; los atrasos quedan registrados"
+            },
+            {
+              "id": "V02",
+              "control": "Origen esperado",
+              "state": "OK",
+              "detail": "Casilla, carpeta y remitente del laboratorio"
+            },
+            {
+              "id": "V03",
+              "control": "Adjunto íntegro",
+              "state": "OK",
+              "detail": "Adjunto legible, no vacío y dentro del límite"
+            },
+            {
+              "id": "V04",
+              "control": "Esquema",
+              "state": "OK",
+              "detail": "Columnas obligatorias únicas: periodo, fecha, factura, sucursal, moneda, bruto, descuento, neto, total_lote"
+            },
+            {
+              "id": "V05",
+              "control": "Tipos y fechas",
+              "state": "OK",
+              "detail": "Tipos válidos y un solo período diario"
+            },
+            {
+              "id": "V06",
+              "control": "Moneda y unidad",
+              "state": "OK",
+              "detail": "Moneda ARS; importes en pesos con hasta dos decimales"
+            },
+            {
+              "id": "V07",
+              "control": "Reenvío exacto",
+              "state": "OK",
+              "detail": "Huella SHA-256 del adjunto"
+            },
+            {
+              "id": "V08",
+              "control": "Facturas repetidas",
+              "state": "OK",
+              "detail": "Una fila por factura dentro del lote"
+            },
+            {
+              "id": "V09",
+              "control": "Clave de sucursal",
+              "state": "OK",
+              "detail": "Sucursales del catálogo ficticio"
+            },
+            {
+              "id": "V10",
+              "control": "Conteo por lote",
+              "state": "OK",
+              "detail": "2 recibidas = 2 aceptadas + 0 rechazadas"
+            },
+            {
+              "id": "V11",
+              "control": "Cuadre monetario",
+              "state": "OK",
+              "detail": "Bruto − descuento = neto por factura y suma = total declarado del lote"
+            },
+            {
+              "id": "V12",
+              "control": "Volumen anómalo",
+              "state": "NO_APLICA",
+              "detail": "Sin día comparable anterior"
+            },
+            {
+              "id": "V13",
+              "control": "Aislamiento",
+              "state": "OK",
+              "detail": "Transacción y bloqueo de escritura; una publicación a la vez"
+            },
+            {
+              "id": "V14",
+              "control": "Paquete completo",
+              "state": "OK",
+              "detail": "Huella y paquete normalizado completos"
+            },
+            {
+              "id": "V15",
+              "control": "SQL contra lote",
+              "state": "OK",
+              "detail": "Conteo e importes coinciden entre lote y filas almacenadas"
+            }
+          ]
+        },
+        {
+          "id": "7da05bd0df894a90",
+          "periodo": "2026-12-07",
+          "status": "rejected",
+          "filename": "02-danado.csv",
+          "received_at": "2026-12-07T09:01:00-03:00",
+          "message": "Bruto − descuento = neto por factura y suma = total declarado del lote",
+          "checks": [
+            {
+              "id": "V01",
+              "control": "Llegada al corte",
+              "state": "OK",
+              "detail": "Entrega del período hasta las 18:00 ART; los atrasos quedan registrados"
+            },
+            {
+              "id": "V02",
+              "control": "Origen esperado",
+              "state": "OK",
+              "detail": "Casilla, carpeta y remitente del laboratorio"
+            },
+            {
+              "id": "V03",
+              "control": "Adjunto íntegro",
+              "state": "OK",
+              "detail": "Adjunto legible, no vacío y dentro del límite"
+            },
+            {
+              "id": "V04",
+              "control": "Esquema",
+              "state": "OK",
+              "detail": "Columnas obligatorias únicas: periodo, fecha, factura, sucursal, moneda, bruto, descuento, neto, total_lote"
+            },
+            {
+              "id": "V05",
+              "control": "Tipos y fechas",
+              "state": "OK",
+              "detail": "Tipos válidos y un solo período diario"
+            },
+            {
+              "id": "V06",
+              "control": "Moneda y unidad",
+              "state": "OK",
+              "detail": "Moneda ARS; importes en pesos con hasta dos decimales"
+            },
+            {
+              "id": "V07",
+              "control": "Reenvío exacto",
+              "state": "OK",
+              "detail": "Huella SHA-256 del adjunto"
+            },
+            {
+              "id": "V08",
+              "control": "Facturas repetidas",
+              "state": "OK",
+              "detail": "Una fila por factura dentro del lote"
+            },
+            {
+              "id": "V09",
+              "control": "Clave de sucursal",
+              "state": "OK",
+              "detail": "Sucursales del catálogo ficticio"
+            },
+            {
+              "id": "V10",
+              "control": "Conteo por lote",
+              "state": "OK",
+              "detail": "2 recibidas = 2 aceptadas + 0 rechazadas"
+            },
+            {
+              "id": "V11",
+              "control": "Cuadre monetario",
+              "state": "ERROR",
+              "detail": "Bruto − descuento = neto por factura y suma = total declarado del lote"
+            },
+            {
+              "id": "V12",
+              "control": "Volumen anómalo",
+              "state": "OMITIDO",
+              "detail": "No se alcanzó esta etapa"
+            },
+            {
+              "id": "V13",
+              "control": "Aislamiento",
+              "state": "OMITIDO",
+              "detail": "No se alcanzó esta etapa"
+            },
+            {
+              "id": "V14",
+              "control": "Paquete completo",
+              "state": "OMITIDO",
+              "detail": "No se alcanzó esta etapa"
+            },
+            {
+              "id": "V15",
+              "control": "SQL contra lote",
+              "state": "OMITIDO",
+              "detail": "No se alcanzó esta etapa"
+            }
+          ]
+        },
+        {
+          "id": "16526d58d2b8426b",
+          "periodo": "2026-12-07",
+          "status": "published",
+          "filename": "01-valido.csv",
+          "received_at": "2026-12-07T09:00:00-03:00",
+          "message": "Lote validado; actualizado el tablero",
+          "checks": [
+            {
+              "id": "V01",
+              "control": "Llegada al corte",
+              "state": "OK",
+              "detail": "Entrega del período hasta las 18:00 ART; los atrasos quedan registrados"
+            },
+            {
+              "id": "V02",
+              "control": "Origen esperado",
+              "state": "OK",
+              "detail": "Casilla, carpeta y remitente del laboratorio"
+            },
+            {
+              "id": "V03",
+              "control": "Adjunto íntegro",
+              "state": "OK",
+              "detail": "Adjunto legible, no vacío y dentro del límite"
+            },
+            {
+              "id": "V04",
+              "control": "Esquema",
+              "state": "OK",
+              "detail": "Columnas obligatorias únicas: periodo, fecha, factura, sucursal, moneda, bruto, descuento, neto, total_lote"
+            },
+            {
+              "id": "V05",
+              "control": "Tipos y fechas",
+              "state": "OK",
+              "detail": "Tipos válidos y un solo período diario"
+            },
+            {
+              "id": "V06",
+              "control": "Moneda y unidad",
+              "state": "OK",
+              "detail": "Moneda ARS; importes en pesos con hasta dos decimales"
+            },
+            {
+              "id": "V07",
+              "control": "Reenvío exacto",
+              "state": "OK",
+              "detail": "Huella SHA-256 del adjunto"
+            },
+            {
+              "id": "V08",
+              "control": "Facturas repetidas",
+              "state": "OK",
+              "detail": "Una fila por factura dentro del lote"
+            },
+            {
+              "id": "V09",
+              "control": "Clave de sucursal",
+              "state": "OK",
+              "detail": "Sucursales del catálogo ficticio"
+            },
+            {
+              "id": "V10",
+              "control": "Conteo por lote",
+              "state": "OK",
+              "detail": "2 recibidas = 2 aceptadas + 0 rechazadas"
+            },
+            {
+              "id": "V11",
+              "control": "Cuadre monetario",
+              "state": "OK",
+              "detail": "Bruto − descuento = neto por factura y suma = total declarado del lote"
+            },
+            {
+              "id": "V12",
+              "control": "Volumen anómalo",
+              "state": "NO_APLICA",
+              "detail": "Sin día comparable anterior"
+            },
+            {
+              "id": "V13",
+              "control": "Aislamiento",
+              "state": "OK",
+              "detail": "Transacción y bloqueo de escritura; una publicación a la vez"
+            },
+            {
+              "id": "V14",
+              "control": "Paquete completo",
+              "state": "OK",
+              "detail": "Huella y paquete normalizado completos"
+            },
+            {
+              "id": "V15",
+              "control": "SQL contra lote",
+              "state": "OK",
+              "detail": "Conteo e importes coinciden entre lote y filas almacenadas"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "label": "4 · Reenvío exacto",
+    "description": "No se publicó dos veces. Sigue vigente ARS 125.000.",
+    "result": "duplicate",
+    "state": {
+      "vigente": {
+        "periodo": "2026-12-07",
+        "id": "cfec64de392c4511",
+        "publicado": "2026-12-07T09:02:00-03:00",
+        "total": "125000.00",
+        "ventas": [
+          {
+            "factura": "FV-0001",
+            "sucursal": "Centro",
+            "neto": "55000.00"
+          },
+          {
+            "factura": "FV-0002",
+            "sucursal": "Norte",
+            "neto": "70000.00"
+          }
+        ]
+      },
+      "historial": [
+        {
+          "id": "2d45b365d7ec4c3f",
+          "periodo": "2026-12-07",
+          "status": "duplicate",
+          "filename": "03-corregido.csv",
+          "received_at": "2026-12-07T09:03:00-03:00",
+          "message": "Reenvío exacto: no se republicó",
+          "checks": [
+            {
+              "id": "V01",
+              "control": "Llegada al corte",
+              "state": "OMITIDO",
+              "detail": "No se alcanzó esta etapa"
+            },
+            {
+              "id": "V02",
+              "control": "Origen esperado",
+              "state": "OK",
+              "detail": "Casilla, carpeta y remitente del laboratorio"
+            },
+            {
+              "id": "V03",
+              "control": "Adjunto íntegro",
+              "state": "OK",
+              "detail": "Adjunto legible, no vacío y dentro del límite"
+            },
+            {
+              "id": "V04",
+              "control": "Esquema",
+              "state": "OMITIDO",
+              "detail": "No se alcanzó esta etapa"
+            },
+            {
+              "id": "V05",
+              "control": "Tipos y fechas",
+              "state": "OMITIDO",
+              "detail": "No se alcanzó esta etapa"
+            },
+            {
+              "id": "V06",
+              "control": "Moneda y unidad",
+              "state": "OMITIDO",
+              "detail": "No se alcanzó esta etapa"
+            },
+            {
+              "id": "V07",
+              "control": "Reenvío exacto",
+              "state": "REPETIDO",
+              "detail": "Huella SHA-256 del adjunto"
+            },
+            {
+              "id": "V08",
+              "control": "Facturas repetidas",
+              "state": "OMITIDO",
+              "detail": "No se alcanzó esta etapa"
+            },
+            {
+              "id": "V09",
+              "control": "Clave de sucursal",
+              "state": "OMITIDO",
+              "detail": "No se alcanzó esta etapa"
+            },
+            {
+              "id": "V10",
+              "control": "Conteo por lote",
+              "state": "OMITIDO",
+              "detail": "No se alcanzó esta etapa"
+            },
+            {
+              "id": "V11",
+              "control": "Cuadre monetario",
+              "state": "OMITIDO",
+              "detail": "No se alcanzó esta etapa"
+            },
+            {
+              "id": "V12",
+              "control": "Volumen anómalo",
+              "state": "OMITIDO",
+              "detail": "No se alcanzó esta etapa"
+            },
+            {
+              "id": "V13",
+              "control": "Aislamiento",
+              "state": "OMITIDO",
+              "detail": "No se alcanzó esta etapa"
+            },
+            {
+              "id": "V14",
+              "control": "Paquete completo",
+              "state": "OMITIDO",
+              "detail": "No se alcanzó esta etapa"
+            },
+            {
+              "id": "V15",
+              "control": "SQL contra lote",
+              "state": "OMITIDO",
+              "detail": "No se alcanzó esta etapa"
+            }
+          ]
+        },
+        {
+          "id": "cfec64de392c4511",
+          "periodo": "2026-12-07",
+          "status": "published",
+          "filename": "03-corregido.csv",
+          "received_at": "2026-12-07T09:02:00-03:00",
+          "message": "Lote validado; actualizado el tablero",
+          "checks": [
+            {
+              "id": "V01",
+              "control": "Llegada al corte",
+              "state": "OK",
+              "detail": "Entrega del período hasta las 18:00 ART; los atrasos quedan registrados"
+            },
+            {
+              "id": "V02",
+              "control": "Origen esperado",
+              "state": "OK",
+              "detail": "Casilla, carpeta y remitente del laboratorio"
+            },
+            {
+              "id": "V03",
+              "control": "Adjunto íntegro",
+              "state": "OK",
+              "detail": "Adjunto legible, no vacío y dentro del límite"
+            },
+            {
+              "id": "V04",
+              "control": "Esquema",
+              "state": "OK",
+              "detail": "Columnas obligatorias únicas: periodo, fecha, factura, sucursal, moneda, bruto, descuento, neto, total_lote"
+            },
+            {
+              "id": "V05",
+              "control": "Tipos y fechas",
+              "state": "OK",
+              "detail": "Tipos válidos y un solo período diario"
+            },
+            {
+              "id": "V06",
+              "control": "Moneda y unidad",
+              "state": "OK",
+              "detail": "Moneda ARS; importes en pesos con hasta dos decimales"
+            },
+            {
+              "id": "V07",
+              "control": "Reenvío exacto",
+              "state": "OK",
+              "detail": "Huella SHA-256 del adjunto"
+            },
+            {
+              "id": "V08",
+              "control": "Facturas repetidas",
+              "state": "OK",
+              "detail": "Una fila por factura dentro del lote"
+            },
+            {
+              "id": "V09",
+              "control": "Clave de sucursal",
+              "state": "OK",
+              "detail": "Sucursales del catálogo ficticio"
+            },
+            {
+              "id": "V10",
+              "control": "Conteo por lote",
+              "state": "OK",
+              "detail": "2 recibidas = 2 aceptadas + 0 rechazadas"
+            },
+            {
+              "id": "V11",
+              "control": "Cuadre monetario",
+              "state": "OK",
+              "detail": "Bruto − descuento = neto por factura y suma = total declarado del lote"
+            },
+            {
+              "id": "V12",
+              "control": "Volumen anómalo",
+              "state": "NO_APLICA",
+              "detail": "Sin día comparable anterior"
+            },
+            {
+              "id": "V13",
+              "control": "Aislamiento",
+              "state": "OK",
+              "detail": "Transacción y bloqueo de escritura; una publicación a la vez"
+            },
+            {
+              "id": "V14",
+              "control": "Paquete completo",
+              "state": "OK",
+              "detail": "Huella y paquete normalizado completos"
+            },
+            {
+              "id": "V15",
+              "control": "SQL contra lote",
+              "state": "OK",
+              "detail": "Conteo e importes coinciden entre lote y filas almacenadas"
+            }
+          ]
+        },
+        {
+          "id": "7da05bd0df894a90",
+          "periodo": "2026-12-07",
+          "status": "rejected",
+          "filename": "02-danado.csv",
+          "received_at": "2026-12-07T09:01:00-03:00",
+          "message": "Bruto − descuento = neto por factura y suma = total declarado del lote",
+          "checks": [
+            {
+              "id": "V01",
+              "control": "Llegada al corte",
+              "state": "OK",
+              "detail": "Entrega del período hasta las 18:00 ART; los atrasos quedan registrados"
+            },
+            {
+              "id": "V02",
+              "control": "Origen esperado",
+              "state": "OK",
+              "detail": "Casilla, carpeta y remitente del laboratorio"
+            },
+            {
+              "id": "V03",
+              "control": "Adjunto íntegro",
+              "state": "OK",
+              "detail": "Adjunto legible, no vacío y dentro del límite"
+            },
+            {
+              "id": "V04",
+              "control": "Esquema",
+              "state": "OK",
+              "detail": "Columnas obligatorias únicas: periodo, fecha, factura, sucursal, moneda, bruto, descuento, neto, total_lote"
+            },
+            {
+              "id": "V05",
+              "control": "Tipos y fechas",
+              "state": "OK",
+              "detail": "Tipos válidos y un solo período diario"
+            },
+            {
+              "id": "V06",
+              "control": "Moneda y unidad",
+              "state": "OK",
+              "detail": "Moneda ARS; importes en pesos con hasta dos decimales"
+            },
+            {
+              "id": "V07",
+              "control": "Reenvío exacto",
+              "state": "OK",
+              "detail": "Huella SHA-256 del adjunto"
+            },
+            {
+              "id": "V08",
+              "control": "Facturas repetidas",
+              "state": "OK",
+              "detail": "Una fila por factura dentro del lote"
+            },
+            {
+              "id": "V09",
+              "control": "Clave de sucursal",
+              "state": "OK",
+              "detail": "Sucursales del catálogo ficticio"
+            },
+            {
+              "id": "V10",
+              "control": "Conteo por lote",
+              "state": "OK",
+              "detail": "2 recibidas = 2 aceptadas + 0 rechazadas"
+            },
+            {
+              "id": "V11",
+              "control": "Cuadre monetario",
+              "state": "ERROR",
+              "detail": "Bruto − descuento = neto por factura y suma = total declarado del lote"
+            },
+            {
+              "id": "V12",
+              "control": "Volumen anómalo",
+              "state": "OMITIDO",
+              "detail": "No se alcanzó esta etapa"
+            },
+            {
+              "id": "V13",
+              "control": "Aislamiento",
+              "state": "OMITIDO",
+              "detail": "No se alcanzó esta etapa"
+            },
+            {
+              "id": "V14",
+              "control": "Paquete completo",
+              "state": "OMITIDO",
+              "detail": "No se alcanzó esta etapa"
+            },
+            {
+              "id": "V15",
+              "control": "SQL contra lote",
+              "state": "OMITIDO",
+              "detail": "No se alcanzó esta etapa"
+            }
+          ]
+        },
+        {
+          "id": "16526d58d2b8426b",
+          "periodo": "2026-12-07",
+          "status": "published",
+          "filename": "01-valido.csv",
+          "received_at": "2026-12-07T09:00:00-03:00",
+          "message": "Lote validado; actualizado el tablero",
+          "checks": [
+            {
+              "id": "V01",
+              "control": "Llegada al corte",
+              "state": "OK",
+              "detail": "Entrega del período hasta las 18:00 ART; los atrasos quedan registrados"
+            },
+            {
+              "id": "V02",
+              "control": "Origen esperado",
+              "state": "OK",
+              "detail": "Casilla, carpeta y remitente del laboratorio"
+            },
+            {
+              "id": "V03",
+              "control": "Adjunto íntegro",
+              "state": "OK",
+              "detail": "Adjunto legible, no vacío y dentro del límite"
+            },
+            {
+              "id": "V04",
+              "control": "Esquema",
+              "state": "OK",
+              "detail": "Columnas obligatorias únicas: periodo, fecha, factura, sucursal, moneda, bruto, descuento, neto, total_lote"
+            },
+            {
+              "id": "V05",
+              "control": "Tipos y fechas",
+              "state": "OK",
+              "detail": "Tipos válidos y un solo período diario"
+            },
+            {
+              "id": "V06",
+              "control": "Moneda y unidad",
+              "state": "OK",
+              "detail": "Moneda ARS; importes en pesos con hasta dos decimales"
+            },
+            {
+              "id": "V07",
+              "control": "Reenvío exacto",
+              "state": "OK",
+              "detail": "Huella SHA-256 del adjunto"
+            },
+            {
+              "id": "V08",
+              "control": "Facturas repetidas",
+              "state": "OK",
+              "detail": "Una fila por factura dentro del lote"
+            },
+            {
+              "id": "V09",
+              "control": "Clave de sucursal",
+              "state": "OK",
+              "detail": "Sucursales del catálogo ficticio"
+            },
+            {
+              "id": "V10",
+              "control": "Conteo por lote",
+              "state": "OK",
+              "detail": "2 recibidas = 2 aceptadas + 0 rechazadas"
+            },
+            {
+              "id": "V11",
+              "control": "Cuadre monetario",
+              "state": "OK",
+              "detail": "Bruto − descuento = neto por factura y suma = total declarado del lote"
+            },
+            {
+              "id": "V12",
+              "control": "Volumen anómalo",
+              "state": "NO_APLICA",
+              "detail": "Sin día comparable anterior"
+            },
+            {
+              "id": "V13",
+              "control": "Aislamiento",
+              "state": "OK",
+              "detail": "Transacción y bloqueo de escritura; una publicación a la vez"
+            },
+            {
+              "id": "V14",
+              "control": "Paquete completo",
+              "state": "OK",
+              "detail": "Huella y paquete normalizado completos"
+            },
+            {
+              "id": "V15",
+              "control": "SQL contra lote",
+              "state": "OK",
+              "detail": "Conteo e importes coinciden entre lote y filas almacenadas"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

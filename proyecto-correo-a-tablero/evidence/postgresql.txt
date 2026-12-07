@@ -1,0 +1,1 @@
+PostgreSQL local real: válido → rechazado sin reemplazo → corregido → duplicado. Probadas concurrencia y vistas de solo lectura.

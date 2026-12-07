@@ -1,0 +1,23 @@
+// Crear una medida por vez en Power BI Desktop.
+// La medida monetaria devuelve BLANK() si el contexto combina monedas.
+Neto vigente =
+IF (
+    HASONEVALUE ( VentasVigentes[moneda] ),
+    SUM ( VentasVigentes[neto] )
+)
+
+// Cuenta la factura una sola vez por período.
+Facturas visibles =
+COALESCE (
+    COUNTROWS ( SUMMARIZE ( VentasVigentes, VentasVigentes[periodo], VentasVigentes[factura] ) ),
+    0
+)
+
+Filas vigentes =
+COALESCE ( COUNTROWS ( VentasVigentes ), 0 )
+
+Lotes registrados =
+COALESCE ( COUNTROWS ( Lotes ), 0 )
+
+Último correo registrado =
+MAX ( Lotes[received_at] )
