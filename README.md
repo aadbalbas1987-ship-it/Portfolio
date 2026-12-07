@@ -1,5 +1,7 @@
 # Andrés Díaz | Portafolio de análisis de datos
 
+**Español** · [English](README.en.md)
+
 **Finanzas · SQL · Python · BI**
 
 Trabajo desde la pregunta de negocio hasta la validación del dato. Este repositorio reúne cinco casos reproducibles y una presentación de mi forma de trabajar. El caso de ventas usa datos públicos; los demás son laboratorios con datos ficticios, no resultados de empresas reales.

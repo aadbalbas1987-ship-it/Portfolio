@@ -1,5 +1,7 @@
 # Especial · Antes de mostrar el número
 
+**Español** · [English](README.en.md)
+
 Presentación de Andrés Díaz como profesional de finanzas, análisis de datos y automatización. Está pensada para explicarle a una persona no técnica cómo se definen las reglas, se comprueban los resultados y se hace visible lo que queda fuera.
 
 **Qué es experiencia:** análisis financiero, control de gestión, automatización de reportes con Excel y Power Query y trabajo sobre tableros y reglas de clasificación en ERP.

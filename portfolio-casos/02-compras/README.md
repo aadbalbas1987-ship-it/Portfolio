@@ -1,5 +1,7 @@
 # 02 · Entregas a tiempo
 
+**Español** · [English](README.en.md)
+
 [Descargar proyecto de Power BI](power-bi.zip) · [Vista ejecutiva](tablero.png) · [Presentación del caso](caso.pdf)
 
 **La decisión:** Decidir qué proveedor requiere seguimiento y qué compra vencida escalar.

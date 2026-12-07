@@ -1,5 +1,7 @@
 # 04 · Stock inmovilizado y riesgo de quiebre
 
+**Español** · [English](README.en.md)
+
 [Descargar proyecto de Power BI](power-bi.zip) · [Vista ejecutiva](tablero.png) · [Presentación del caso](caso.pdf)
 
 **La decisión:** Separar lo urgente para reponer de lo que conviene dejar de comprar.

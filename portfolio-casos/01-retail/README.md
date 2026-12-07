@@ -1,5 +1,7 @@
 # 01 · Ventas con contexto
 
+**Español** · [English](README.en.md)
+
 [Descargar proyecto de Power BI](power-bi.zip) · [Vista ejecutiva](tablero.png) · [Presentación del caso](caso.pdf)
 
 **La decisión:** Comparar mercados sin mezclar devoluciones con ventas.

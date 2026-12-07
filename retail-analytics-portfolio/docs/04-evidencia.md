@@ -1,5 +1,7 @@
 # Evidencia de ejecución
 
+**Español** · [English](04-evidencia.en.md)
+
 ## Muestra sintética (incluida)
 
 | Control | Resultado |

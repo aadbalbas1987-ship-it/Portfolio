@@ -1,5 +1,7 @@
 # 03 · Prioridad de cobro
 
+**Español** · [English](README.en.md)
+
 [Descargar proyecto de Power BI](power-bi.zip) · [Vista ejecutiva](tablero.png) · [Presentación del caso](caso.pdf)
 
 **La decisión:** Priorizar cobranzas según antigüedad y saldo, no solo por cantidad de facturas.

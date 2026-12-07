@@ -1,5 +1,7 @@
 # 05 · ¿Está el tablero listo a las 08:00?
 
+**Español** · [English](README.en.md)
+
 [Descargar proyecto de Power BI](power-bi.zip) · [Vista ejecutiva](tablero.png) · [Presentación del caso](caso.pdf)
 
 **La decisión:** Saber si el tablero llegó a tiempo, incluso cuando no hubo corrida.

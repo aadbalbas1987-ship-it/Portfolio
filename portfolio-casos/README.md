@@ -1,5 +1,7 @@
 # Andrés Díaz | Portafolio de análisis de datos
 
+**Español** · [English](README.en.md)
+
 Cinco casos sobre decisiones concretas y una presentación personal. Cada caso empieza con una pregunta, muestra el resultado y termina con el control que permite confiar en ese número y la decisión que tomaría.
 
 | Caso | Pregunta que resuelve | Evidencia |

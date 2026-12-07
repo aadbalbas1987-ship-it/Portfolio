@@ -1,5 +1,7 @@
 # Práctica SQL: tres consultas que tenés que poder explicar
 
+**Español** · [English](01-sql.en.md)
+
 Abrí la base generada con DB Browser for SQLite o `sqlite3 output-demo/retail.sqlite`. Usá primero los archivos de `sql/` como referencia, pero intentá resolver las consignas antes de copiar las respuestas.
 
 1. **Ventas por país.** Sumá `line_total_pence` solo cuando `line_kind = 'sale'`. Agrupá por `country`. Dividí por 100.0 para mostrar libras recién al final. Explicá por qué contar filas no te da la cantidad de pedidos.

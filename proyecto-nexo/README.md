@@ -1,5 +1,7 @@
 # Nexo | Centro de control gerencial
 
+**Español** · [English](README.en.md)
+
 **Proyecto insignia de Andrés Díaz · Power BI, Python y SQL**
 
 El comercio vende más, pero no dispone de suficiente caja para las próximas semanas. Nexo integra ventas, cobranzas, compras, proveedores e inventario para decidir qué cobro adelantar, qué orden se puede reprogramar y qué reposición conviene proteger.

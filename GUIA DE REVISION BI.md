@@ -1,5 +1,7 @@
 # Cómo revisar los proyectos de Power BI
 
+**Español** · [English](GUIA%20DE%20REVISION%20BI.en.md)
+
 1. Descargá y extraé el ZIP de un caso completo.
 2. Abrí el archivo `.pbip` con Power BI Desktop y elegí **Actualizar**.
 3. En **Decisión**, empezá sin filtros y verificá los totales del README del caso.

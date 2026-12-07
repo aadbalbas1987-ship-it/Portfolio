@@ -1,5 +1,7 @@
 # Retail Analytics | Del dato al tablero
 
+**Español** · [English](README.en.md)
+
 Proyecto de portfolio de **Andrés Antolín Díaz Balbás**. Analiza ventas y cancelaciones de un comercio electrónico del Reino Unido usando datos históricos públicos. El objetivo no es solo hacer un tablero: es demostrar de dónde sale cada cifra y qué hacer cuando los datos no cierran.
 
 **Pregunta de negocio:** ¿En qué meses y países se concentran las ventas netas y dónde pesan más las cancelaciones?

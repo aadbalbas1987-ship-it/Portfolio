@@ -1,5 +1,7 @@
 # Power BI: tablero de ventas y cancelaciones
 
+**Español** · [English](02-power-bi.en.md)
+
 Desde Power BI Desktop, en Windows, importá `sales_lines.csv` generado por Python. Nombrá la tabla `Ventas`. Configurá `invoice_id`, `stock_code` y `customer_id` como **Texto**, `line_total_pence` como **Número entero** e `invoice_date` como **Fecha/hora**, verificando la vista previa. Creá en Power Query una columna de tipo fecha llamada `Fecha`, sin hora. Construí una dimensión calendario continua y vinculá `Calendario[Fecha]` (1) con `Ventas[Fecha]` (*) usando filtro en una dirección.
 
 Creá estas medidas (si tu configuración usa punto y coma, ajustá los separadores):

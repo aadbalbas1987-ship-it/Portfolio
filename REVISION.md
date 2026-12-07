@@ -1,5 +1,7 @@
 # Revisión de la primera edición
 
+**Español** · [English](REVISION.en.md)
+
 Edición preparada para mostrar el trabajo sin publicar datos sensibles. Se verificó el proyecto en un entorno local con datos públicos o ficticios. No se probó contra ERP, correo real ni servicios de producción.
 
 | Proyecto | Falla o riesgo revisado | Corrección y prueba |
